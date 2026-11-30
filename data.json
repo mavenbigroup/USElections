@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-30T14:42:05+00:00",
+ "generated": "2026-11-30T14:43:05+00:00",
  "sources": {
   "kalshi": {
    "ok": true,
-   "at": "2026-11-30T14:42:10+00:00"
+   "at": "2026-11-30T14:43:10+00:00"
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-11-30T14:42:10+00:00"
+   "at": "2026-11-30T14:43:11+00:00"
   },
   "predictit": {
    "ok": false,
@@ -22,7 +22,7 @@
   "polldesk": {
    "ok": false,
    "at": "2026-11-30T03:53:17+00:00",
-   "error": "The read operation timed out"
+   "error": "Polling Desk table parsed nothing"
   },
   "forecast": {
    "ok": false,
@@ -31,11 +31,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2026-11-30T14:42:31+00:00"
+   "at": "2026-11-30T14:43:23+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2026-11-30T14:42:31+00:00"
+   "at": "2026-11-30T14:43:23+00:00"
   }
  },
  "baseline": {
@@ -65,7 +65,8 @@
   "sen": {
    "AK": 99.9,
    "IA": 99.9,
-   "NC": 99.8,
+   "MN": 99.9,
+   "NH": 99.9,
    "TX": 99.7
   },
   "senate_d": 99.9,
@@ -545,17 +546,17 @@
    "mode": "full",
    "fetched": 0,
    "total": null,
-   "updated": "2026-11-30T14:42:20+00:00",
+   "updated": "2026-11-30T14:42:55+00:00",
    "final": true,
    "filters": {},
-   "started": "2026-11-30T14:42:00+00:00",
+   "started": "2026-11-30T14:42:35+00:00",
    "types": {},
    "matched": 0,
    "matched_keys": []
   }
  },
  "results": {
-  "updated": "2026-11-30T14:42:31+00:00",
+  "updated": "2026-11-30T14:43:23+00:00",
   "races": {
    "GU-GOV": {
     "d": 14925,
