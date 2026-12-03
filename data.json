@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-03T19:57:32+00:00",
+ "generated": "2026-12-03T19:58:32+00:00",
  "sources": {
   "kalshi": {
    "ok": true,
-   "at": "2026-12-03T19:57:36+00:00"
+   "at": "2026-12-03T19:58:36+00:00"
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-12-03T19:57:36+00:00"
+   "at": "2026-12-03T19:58:36+00:00"
   },
   "predictit": {
    "ok": false,
@@ -21,7 +21,7 @@
   },
   "polldesk": {
    "ok": true,
-   "at": "2026-12-03T19:57:37+00:00"
+   "at": "2026-12-03T19:58:37+00:00"
   },
   "forecast": {
    "ok": false,
@@ -30,11 +30,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2026-12-03T19:57:37+00:00"
+   "at": "2026-12-03T19:58:37+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2026-12-03T19:57:37+00:00"
+   "at": "2026-12-03T19:58:37+00:00"
   }
  },
  "baseline": {
@@ -64,8 +64,7 @@
    "IA": 99.9,
    "ME": 99.9,
    "MN": 99.9,
-   "NH": 99.9,
-   "SC": 99.8
+   "NE": 0.1
   },
   "senate_d": 99.9,
   "house_d": 99.9
@@ -5096,14 +5095,14 @@
    "mode": "filtered",
    "fetched": 572,
    "total": null,
-   "updated": "2026-12-03T19:57:31+00:00",
+   "updated": "2026-12-03T19:58:31+00:00",
    "final": true,
    "filters": {
     "senate": "US Senate",
     "governor": "Governor",
     "house": "House of Representatives"
    },
-   "started": "2026-12-03T19:57:26+00:00",
+   "started": "2026-12-03T19:58:26+00:00",
    "types": {
     "House of Representatives": 456,
     "Governor": 60,
@@ -5195,7 +5194,7 @@
   }
  },
  "results": {
-  "updated": "2026-12-03T19:57:37+00:00",
+  "updated": "2026-12-03T19:58:37+00:00",
   "races": {
    "TX-SEN": {
     "d": 5459324,
