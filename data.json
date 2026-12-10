@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-10T04:48:23+00:00",
+ "generated": "2026-12-10T20:16:50+00:00",
  "sources": {
   "kalshi": {
    "ok": true,
-   "at": "2026-12-10T04:48:25+00:00"
+   "at": "2026-12-10T20:16:55+00:00"
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-12-10T04:48:25+00:00"
+   "at": "2026-12-10T20:16:56+00:00"
   },
   "predictit": {
    "ok": false,
@@ -21,7 +21,7 @@
   },
   "polldesk": {
    "ok": true,
-   "at": "2026-12-10T04:48:26+00:00"
+   "at": "2026-12-10T20:16:57+00:00"
   },
   "forecast": {
    "ok": false,
@@ -29,12 +29,13 @@
    "error": "forecast strip parsed nothing"
   },
   "results_auto": {
-   "ok": true,
-   "at": "2026-12-10T04:48:26+00:00"
+   "ok": false,
+   "at": "2026-12-10T04:48:26+00:00",
+   "error": "no civicAPI results yet (background scraper starting)"
   },
   "results": {
    "ok": true,
-   "at": "2026-12-10T04:48:26+00:00"
+   "at": "2026-12-10T20:16:57+00:00"
   }
  },
  "baseline": {
@@ -55,11 +56,17 @@
    "NV": 99.9,
    "NM": 99.9,
    "NY": 99.8,
-   "SC": 1.9
+   "OH": 99.8,
+   "OK": 0.4,
+   "OR": 99.9,
+   "PA": 99.9,
+   "SC": 1.9,
+   "VT": 0.2
   },
   "sen": {
-   "IA": 99.9,
-   "MN": 99.9
+   "MI": 99.9,
+   "NC": 99.8,
+   "SC": 99.8
   },
   "senate_d": 99.9,
   "house_d": 99.9
@@ -5190,7 +5197,7 @@
   }
  },
  "results": {
-  "updated": "2026-12-10T04:48:26+00:00",
+  "updated": "2026-12-10T20:16:57+00:00",
   "races": {
    "HI-GOV": {
     "d": 279445,
