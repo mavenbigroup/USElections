@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T05:00:10+00:00",
+ "generated": "2026-12-20T10:30:36+00:00",
  "sources": {
   "kalshi": {
    "ok": true,
-   "at": "2026-12-20T05:00:13+00:00"
+   "at": "2026-12-20T10:30:41+00:00"
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-12-20T05:00:14+00:00"
+   "at": "2026-12-20T10:30:41+00:00"
   },
   "predictit": {
    "ok": false,
@@ -21,7 +21,7 @@
   },
   "polldesk": {
    "ok": true,
-   "at": "2026-12-20T05:00:14+00:00"
+   "at": "2026-12-20T10:30:42+00:00"
   },
   "forecast": {
    "ok": false,
@@ -30,11 +30,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2026-12-20T05:00:15+00:00"
+   "at": "2026-12-20T10:30:42+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2026-12-20T05:00:15+00:00"
+   "at": "2026-12-20T10:30:42+00:00"
   }
  },
  "baseline": {
@@ -54,11 +54,18 @@
    "NE": 0.7,
    "NV": 99.9,
    "NM": 99.9,
+   "NY": 99.8,
    "OH": 99.8,
-   "SC": 1.9
+   "OK": 0.4,
+   "PA": 99.9,
+   "VT": 0.2
   },
   "sen": {
-   "MI": 99.9
+   "IA": 99.9,
+   "ME": 99.9,
+   "NC": 99.8,
+   "NH": 99.9,
+   "SC": 99.8
   },
   "senate_d": 99.9,
   "house_d": 99.9
@@ -531,6 +538,15 @@
  },
  "results_auto": {
   "races": {
+   "OK-GOV": {
+    "d": 514776,
+    "r": 582039,
+    "o": 24115,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87582,
+    "called": "R"
+   },
    "SD-GOV": {
     "d": 111161,
     "r": 193335,
@@ -693,267 +709,6 @@
     "raceId": 87375,
     "called": "D"
    },
-   "OK-GOV": {
-    "d": 514776,
-    "r": 582039,
-    "o": 24115,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87582,
-    "called": "R"
-   },
-   "AK-SEN": {
-    "d": 144583,
-    "r": 138129,
-    "o": 4767,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86916,
-    "called": "D"
-   },
-   "IL-SEN": {
-    "d": 2617077,
-    "r": 1531417,
-    "o": 67264,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87129,
-    "called": "D"
-   },
-   "ME-SEN": {
-    "d": 376070,
-    "r": 332806,
-    "o": 882,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87188,
-    "called": "D"
-   },
-   "SC-SEN": {
-    "d": 1044033,
-    "r": 952308,
-    "o": 45324,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87409,
-    "called": "D"
-   },
-   "NC-SEN": {
-    "d": 2480640,
-    "r": 1648870,
-    "o": 92794,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87346,
-    "called": "D"
-   },
-   "KY-SEN": {
-    "d": 611987,
-    "r": 784000,
-    "o": 29898,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87174,
-    "called": "R"
-   },
-   "RI-SEN": {
-    "d": 240707,
-    "r": 105459,
-    "o": 14258,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87396,
-    "called": "D"
-   },
-   "NJ-SEN": {
-    "d": 1873468,
-    "r": 1038585,
-    "o": 81906,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87302,
-    "called": "D"
-   },
-   "SD-SEN": {
-    "d": 0,
-    "r": 184590,
-    "o": 120513,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87446,
-    "called": "R"
-   },
-   "KS-SEN": {
-    "d": 561143,
-    "r": 505558,
-    "o": 33195,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87162,
-    "called": "D"
-   },
-   "ID-SEN": {
-    "d": 0,
-    "r": 402983,
-    "o": 310298,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87103,
-    "called": "R"
-   },
-   "TX-SEN": {
-    "d": 5459324,
-    "r": 4256328,
-    "o": 200387,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87438,
-    "called": "D"
-   },
-   "MS-SEN": {
-    "d": 480153,
-    "r": 472122,
-    "o": 20469,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 81004,
-    "called": "D"
-   },
-   "FL-SEN": {
-    "d": 3974763,
-    "r": 4211592,
-    "o": 94675,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87068,
-    "called": "R"
-   },
-   "AR-SEN": {
-    "d": 377108,
-    "r": 481495,
-    "o": 29539,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86949,
-    "called": "R"
-   },
-   "AL-SEN": {
-    "d": 759018,
-    "r": 918207,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86907,
-    "called": "R"
-   },
-   "OR-SEN": {
-    "d": 1143859,
-    "r": 759109,
-    "o": 66244,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87374,
-    "called": "D"
-   },
-   "LA-SEN": {
-    "d": 720516,
-    "r": 746466,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87183,
-    "called": "R"
-   },
-   "IA-SEN": {
-    "d": 688613,
-    "r": 631276,
-    "o": 43482,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87151,
-    "called": "D"
-   },
-   "GA-SEN": {
-    "d": 2469059,
-    "r": 1713673,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87087,
-    "called": "D"
-   },
-   "FL-08": {
-    "d": 149667,
-    "r": 169928,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87047,
-    "called": "R"
-   },
-   "FL-04": {
-    "d": 144926,
-    "r": 151217,
-    "o": 5030,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87043,
-    "called": "R"
-   },
-   "FL-10": {
-    "d": 0,
-    "r": 0,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87049,
-    "called": "D"
-   },
-   "FL-06": {
-    "d": 132376,
-    "r": 195388,
-    "o": 4057,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87045,
-    "called": "R"
-   },
-   "NJ-08": {
-    "d": 112422,
-    "r": 0,
-    "o": 15333,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87297,
-    "called": "D"
-   },
-   "NY-01": {
-    "d": 145869,
-    "r": 152546,
-    "o": 170,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87303,
-    "called": "R"
-   },
-   "NJ-10": {
-    "d": 156778,
-    "r": 28198,
-    "o": 92,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87299,
-    "called": "D"
-   },
-   "FL-01": {
-    "d": 103752,
-    "r": 181952,
-    "o": 5337,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87040,
-    "called": "R"
-   },
    "NY-03": {
     "d": 141870,
     "r": 115330,
@@ -1062,6 +817,312 @@
     "raceId": 87041,
     "called": "R"
    },
+   "FL-08": {
+    "d": 149667,
+    "r": 169928,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87047,
+    "called": "R"
+   },
+   "FL-04": {
+    "d": 144926,
+    "r": 151217,
+    "o": 5030,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87043,
+    "called": "R"
+   },
+   "FL-10": {
+    "d": 0,
+    "r": 0,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87049,
+    "called": "D"
+   },
+   "FL-06": {
+    "d": 132376,
+    "r": 195388,
+    "o": 4057,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87045,
+    "called": "R"
+   },
+   "NJ-08": {
+    "d": 112422,
+    "r": 0,
+    "o": 15333,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87297,
+    "called": "D"
+   },
+   "NY-01": {
+    "d": 145869,
+    "r": 152546,
+    "o": 170,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87303,
+    "called": "R"
+   },
+   "NJ-10": {
+    "d": 156778,
+    "r": 28198,
+    "o": 92,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87299,
+    "called": "D"
+   },
+   "FL-01": {
+    "d": 103752,
+    "r": 181952,
+    "o": 5337,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87040,
+    "called": "R"
+   },
+   "TX-SEN": {
+    "d": 5459324,
+    "r": 4256328,
+    "o": 200387,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87438,
+    "called": "D"
+   },
+   "MS-SEN": {
+    "d": 480153,
+    "r": 472122,
+    "o": 20469,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 81004,
+    "called": "D"
+   },
+   "FL-SEN": {
+    "d": 3974763,
+    "r": 4211592,
+    "o": 94675,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87068,
+    "called": "R"
+   },
+   "AR-SEN": {
+    "d": 377108,
+    "r": 481495,
+    "o": 29539,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86949,
+    "called": "R"
+   },
+   "AL-SEN": {
+    "d": 759018,
+    "r": 918207,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86907,
+    "called": "R"
+   },
+   "OR-SEN": {
+    "d": 1143859,
+    "r": 759109,
+    "o": 66244,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87374,
+    "called": "D"
+   },
+   "LA-SEN": {
+    "d": 720516,
+    "r": 746466,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87183,
+    "called": "R"
+   },
+   "IA-SEN": {
+    "d": 688613,
+    "r": 631276,
+    "o": 43482,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87151,
+    "called": "D"
+   },
+   "GA-SEN": {
+    "d": 2469059,
+    "r": 1713673,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87087,
+    "called": "D"
+   },
+   "AK-SEN": {
+    "d": 144583,
+    "r": 138129,
+    "o": 4767,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86916,
+    "called": "D"
+   },
+   "IL-SEN": {
+    "d": 2617077,
+    "r": 1531417,
+    "o": 67264,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87129,
+    "called": "D"
+   },
+   "ME-SEN": {
+    "d": 376070,
+    "r": 332806,
+    "o": 882,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87188,
+    "called": "D"
+   },
+   "SC-SEN": {
+    "d": 1044033,
+    "r": 952308,
+    "o": 45324,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87409,
+    "called": "D"
+   },
+   "NC-SEN": {
+    "d": 2480640,
+    "r": 1648870,
+    "o": 92794,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87346,
+    "called": "D"
+   },
+   "KY-SEN": {
+    "d": 611987,
+    "r": 784000,
+    "o": 29898,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87174,
+    "called": "R"
+   },
+   "RI-SEN": {
+    "d": 240707,
+    "r": 105459,
+    "o": 14258,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87396,
+    "called": "D"
+   },
+   "NJ-SEN": {
+    "d": 1873468,
+    "r": 1038585,
+    "o": 81906,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87302,
+    "called": "D"
+   },
+   "SD-SEN": {
+    "d": 0,
+    "r": 184590,
+    "o": 120513,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87446,
+    "called": "R"
+   },
+   "KS-SEN": {
+    "d": 561143,
+    "r": 505558,
+    "o": 33195,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87162,
+    "called": "D"
+   },
+   "ID-SEN": {
+    "d": 0,
+    "r": 402983,
+    "o": 310298,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87103,
+    "called": "R"
+   },
+   "NH-SEN": {
+    "d": 355898,
+    "r": 268559,
+    "o": 12867,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87283,
+    "called": "D"
+   },
+   "MT-SEN": {
+    "d": 59984,
+    "r": 235693,
+    "o": 193592,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87247,
+    "called": "R"
+   },
+   "WV-SEN": {
+    "d": 173656,
+    "r": 266772,
+    "o": 17183,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87477,
+    "called": "R"
+   },
+   "NM-SEN": {
+    "d": 459052,
+    "r": 266524,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87288,
+    "called": "D"
+   },
+   "NE-SEN": {
+    "d": 0,
+    "r": 382401,
+    "o": 384801,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87254,
+    "called": "R"
+   },
+   "MI-SEN": {
+    "d": 2508410,
+    "r": 2173412,
+    "o": 99241,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87214,
+    "called": "D"
+   },
    "MA-SEN": {
     "d": 1718276,
     "r": 855969,
@@ -1142,96 +1203,6 @@
     "src": "civicapi",
     "raceId": 87475,
     "called": "R"
-   },
-   "NH-SEN": {
-    "d": 355898,
-    "r": 268559,
-    "o": 12867,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87283,
-    "called": "D"
-   },
-   "MT-SEN": {
-    "d": 59984,
-    "r": 235693,
-    "o": 193592,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87247,
-    "called": "R"
-   },
-   "WV-SEN": {
-    "d": 173656,
-    "r": 266772,
-    "o": 17183,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87477,
-    "called": "R"
-   },
-   "NM-SEN": {
-    "d": 459052,
-    "r": 266524,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87288,
-    "called": "D"
-   },
-   "NE-SEN": {
-    "d": 0,
-    "r": 382401,
-    "o": 384801,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87254,
-    "called": "R"
-   },
-   "MI-SEN": {
-    "d": 2508410,
-    "r": 2173412,
-    "o": 99241,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87214,
-    "called": "D"
-   },
-   "NH-GOV": {
-    "d": 296773,
-    "r": 324846,
-    "o": 10362,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87284,
-    "called": "R"
-   },
-   "AK-GOV": {
-    "d": 145546,
-    "r": 138531,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 148898,
-    "called": "D"
-   },
-   "CO-GOV": {
-    "d": 1639208,
-    "r": 890538,
-    "o": 151681,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87018,
-    "called": "D"
-   },
-   "MN-GOV": {
-    "d": 1570672,
-    "r": 1206705,
-    "o": 53890,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87230,
-    "called": "D"
    },
    "NM-GOV": {
     "d": 416455,
@@ -1349,6 +1320,42 @@
     "src": "civicapi",
     "raceId": 87476,
     "called": "R"
+   },
+   "NH-GOV": {
+    "d": 296773,
+    "r": 324846,
+    "o": 10362,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87284,
+    "called": "R"
+   },
+   "AK-GOV": {
+    "d": 145546,
+    "r": 138531,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 148898,
+    "called": "D"
+   },
+   "CO-GOV": {
+    "d": 1639208,
+    "r": 890538,
+    "o": 151681,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87018,
+    "called": "D"
+   },
+   "MN-GOV": {
+    "d": 1570672,
+    "r": 1206705,
+    "o": 53890,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87230,
+    "called": "D"
    },
    "FL-21": {
     "d": 153268,
@@ -1530,87 +1537,6 @@
     "raceId": 87051,
     "called": "R"
    },
-   "NY-22": {
-    "d": 161708,
-    "r": 114691,
-    "o": 221,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87324,
-    "called": "D"
-   },
-   "NY-18": {
-    "d": 169001,
-    "r": 99621,
-    "o": 194,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87320,
-    "called": "D"
-   },
-   "FL-22": {
-    "d": 153183,
-    "r": 141943,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87061,
-    "called": "D"
-   },
-   "NY-26": {
-    "d": 167886,
-    "r": 85536,
-    "o": 383,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87328,
-    "called": "D"
-   },
-   "NY-20": {
-    "d": 185280,
-    "r": 104941,
-    "o": 255,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87322,
-    "called": "D"
-   },
-   "FL-24": {
-    "d": 164895,
-    "r": 39547,
-    "o": 420,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87063,
-    "called": "D"
-   },
-   "NY-23": {
-    "d": 121908,
-    "r": 183963,
-    "o": 149,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87325,
-    "called": "R"
-   },
-   "FL-26": {
-    "d": 112899,
-    "r": 114581,
-    "o": 2352,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87065,
-    "called": "R"
-   },
-   "NY-15": {
-    "d": 93812,
-    "r": 13004,
-    "o": 15353,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87317,
-    "called": "D"
-   },
    "FL-28": {
     "d": 107917,
     "r": 125037,
@@ -1710,58 +1636,85 @@
     "raceId": 87318,
     "called": "D"
    },
-   "GA-09": {
-    "d": 125653,
-    "r": 182986,
+   "NY-22": {
+    "d": 161708,
+    "r": 114691,
+    "o": 221,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87324,
+    "called": "D"
+   },
+   "NY-18": {
+    "d": 169001,
+    "r": 99621,
+    "o": 194,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87320,
+    "called": "D"
+   },
+   "FL-22": {
+    "d": 153183,
+    "r": 141943,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87081,
+    "raceId": 87061,
+    "called": "D"
+   },
+   "NY-26": {
+    "d": 167886,
+    "r": 85536,
+    "o": 383,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87328,
+    "called": "D"
+   },
+   "NY-20": {
+    "d": 185280,
+    "r": 104941,
+    "o": 255,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87322,
+    "called": "D"
+   },
+   "FL-24": {
+    "d": 164895,
+    "r": 39547,
+    "o": 420,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87063,
+    "called": "D"
+   },
+   "NY-23": {
+    "d": 121908,
+    "r": 183963,
+    "o": 149,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87325,
     "called": "R"
    },
-   "NC-02": {
-    "d": 246446,
-    "r": 76976,
-    "o": 4834,
+   "FL-26": {
+    "d": 112899,
+    "r": 114581,
+    "o": 2352,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87333,
-    "called": "D"
-   },
-   "GA-11": {
-    "d": 146967,
-    "r": 182230,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87083,
+    "raceId": 87065,
     "called": "R"
    },
-   "NC-04": {
-    "d": 284548,
-    "r": 68019,
-    "o": 7004,
+   "NY-15": {
+    "d": 93812,
+    "r": 13004,
+    "o": 15353,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87335,
-    "called": "D"
-   },
-   "GA-04": {
-    "d": 217340,
-    "r": 45644,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87076,
-    "called": "D"
-   },
-   "NC-06": {
-    "d": 140707,
-    "r": 134103,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87337,
+    "raceId": 87317,
     "called": "D"
    },
    "GA-06": {
@@ -1890,49 +1843,58 @@
     "raceId": 87075,
     "called": "R"
    },
-   "OH-06": {
-    "d": 107310,
-    "r": 163675,
+   "GA-09": {
+    "d": 125653,
+    "r": 182986,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87355,
+    "raceId": 87081,
     "called": "R"
    },
-   "OH-01": {
-    "d": 176453,
-    "r": 139343,
-    "o": 8675,
+   "NC-02": {
+    "d": 246446,
+    "r": 76976,
+    "o": 4834,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87350,
+    "raceId": 87333,
     "called": "D"
    },
-   "NC-10": {
-    "d": 144081,
-    "r": 146590,
-    "o": 4710,
+   "GA-11": {
+    "d": 146967,
+    "r": 182230,
+    "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87341,
+    "raceId": 87083,
     "called": "R"
    },
-   "HI-01": {
-    "d": 126337,
-    "r": 40308,
-    "o": 9359,
+   "NC-04": {
+    "d": 284548,
+    "r": 68019,
+    "o": 7004,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87098,
+    "raceId": 87335,
     "called": "D"
    },
-   "NC-13": {
-    "d": 160860,
-    "r": 152864,
-    "o": 4511,
+   "GA-04": {
+    "d": 217340,
+    "r": 45644,
+    "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87344,
+    "raceId": 87076,
+    "called": "D"
+   },
+   "NC-06": {
+    "d": 140707,
+    "r": 134103,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87337,
     "called": "D"
    },
    "OH-07": {
@@ -2070,6 +2032,114 @@
     "raceId": 87343,
     "called": "D"
    },
+   "OH-06": {
+    "d": 107310,
+    "r": 163675,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87355,
+    "called": "R"
+   },
+   "OH-01": {
+    "d": 176453,
+    "r": 139343,
+    "o": 8675,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87350,
+    "called": "D"
+   },
+   "NC-10": {
+    "d": 144081,
+    "r": 146590,
+    "o": 4710,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87341,
+    "called": "R"
+   },
+   "HI-01": {
+    "d": 126337,
+    "r": 40308,
+    "o": 9359,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87098,
+    "called": "D"
+   },
+   "NC-13": {
+    "d": 160860,
+    "r": 152864,
+    "o": 4511,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87344,
+    "called": "D"
+   },
+   "OR-05": {
+    "d": 196049,
+    "r": 159425,
+    "o": 8386,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87372,
+    "called": "D"
+   },
+   "IL-02": {
+    "d": 160955,
+    "r": 57484,
+    "o": 7,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87113,
+    "called": "D"
+   },
+   "ID-02": {
+    "d": 133156,
+    "r": 170868,
+    "o": 26643,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87105,
+    "called": "R"
+   },
+   "IL-04": {
+    "d": 117273,
+    "r": 25936,
+    "o": 21052,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87115,
+    "called": "D"
+   },
+   "OH-15": {
+    "d": 149287,
+    "r": 130225,
+    "o": 8244,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87364,
+    "called": "D"
+   },
+   "OH-10": {
+    "d": 149024,
+    "r": 144086,
+    "o": 8906,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87359,
+    "called": "D"
+   },
+   "IL-06": {
+    "d": 169468,
+    "r": 99524,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87117,
+    "called": "D"
+   },
    "OR-02": {
     "d": 118917,
     "r": 189959,
@@ -2187,67 +2257,49 @@
     "raceId": 87363,
     "called": "R"
    },
-   "OR-05": {
-    "d": 196049,
-    "r": 159425,
-    "o": 8386,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87372,
-    "called": "D"
-   },
-   "IL-02": {
-    "d": 160955,
-    "r": 57484,
-    "o": 7,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87113,
-    "called": "D"
-   },
-   "ID-02": {
-    "d": 133156,
-    "r": 170868,
-    "o": 26643,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87105,
-    "called": "R"
-   },
-   "IL-04": {
-    "d": 117273,
-    "r": 25936,
-    "o": 21052,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87115,
-    "called": "D"
-   },
-   "OH-15": {
-    "d": 149287,
-    "r": 130225,
-    "o": 8244,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87364,
-    "called": "D"
-   },
-   "OH-10": {
-    "d": 149024,
-    "r": 144086,
-    "o": 8906,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87359,
-    "called": "D"
-   },
-   "IL-06": {
-    "d": 169468,
-    "r": 99524,
+   "PA-07": {
+    "d": 166671,
+    "r": 129431,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87117,
+    "raceId": 87382,
+    "called": "D"
+   },
+   "IL-12": {
+    "d": 86102,
+    "r": 196095,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87123,
+    "called": "R"
+   },
+   "IL-08": {
+    "d": 140071,
+    "r": 77335,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87119,
+    "called": "D"
+   },
+   "PA-09": {
+    "d": 104028,
+    "r": 165751,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87384,
+    "called": "R"
+   },
+   "IL-14": {
+    "d": 156983,
+    "r": 92673,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87125,
     "called": "D"
    },
    "PA-02": {
@@ -2385,49 +2437,22 @@
     "raceId": 87121,
     "called": "D"
    },
-   "PA-07": {
-    "d": 166671,
-    "r": 129431,
+   "IN-05": {
+    "d": 134511,
+    "r": 125884,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87382,
+    "raceId": 87139,
     "called": "D"
    },
-   "IL-12": {
-    "d": 86102,
-    "r": 196095,
-    "o": 0,
+   "IN-01": {
+    "d": 142270,
+    "r": 83468,
+    "o": 67,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87123,
-    "called": "R"
-   },
-   "IL-08": {
-    "d": 140071,
-    "r": 77335,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87119,
-    "called": "D"
-   },
-   "PA-09": {
-    "d": 104028,
-    "r": 165751,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87384,
-    "called": "R"
-   },
-   "IL-14": {
-    "d": 156983,
-    "r": 92673,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87125,
+    "raceId": 87135,
     "called": "D"
    },
    "IN-08": {
@@ -2592,23 +2617,32 @@
     "raceId": 87387,
     "called": "D"
    },
-   "IN-05": {
-    "d": 134511,
-    "r": 125884,
+   "AL-01": {
+    "d": 95812,
+    "r": 137578,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87139,
-    "called": "D"
+    "raceId": 86900,
+    "called": "R"
    },
-   "IN-01": {
-    "d": 142270,
-    "r": 83468,
-    "o": 67,
+   "IA-03": {
+    "d": 189435,
+    "r": 163687,
+    "o": 869,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87135,
+    "raceId": 87149,
     "called": "D"
+   },
+   "MS-03": {
+    "d": 106650,
+    "r": 147295,
+    "o": 3225,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 81002,
+    "called": "R"
    },
    "AL-03": {
     "d": 80124,
@@ -2763,32 +2797,86 @@
     "raceId": 87147,
     "called": "D"
    },
-   "AL-01": {
-    "d": 95812,
-    "r": 137578,
+   "AL-07": {
+    "d": 174823,
+    "r": 77085,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86900,
-    "called": "R"
-   },
-   "IA-03": {
-    "d": 189435,
-    "r": 163687,
-    "o": 869,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87149,
+    "raceId": 86906,
     "called": "D"
    },
-   "MS-03": {
-    "d": 106650,
-    "r": 147295,
-    "o": 3225,
+   "TX-06": {
+    "d": 128566,
+    "r": 140111,
+    "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 81002,
+    "raceId": 87415,
     "called": "R"
+   },
+   "TX-14": {
+    "d": 130169,
+    "r": 152776,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87421,
+    "called": "R"
+   },
+   "AL-06": {
+    "d": 111203,
+    "r": 150107,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86905,
+    "called": "R"
+   },
+   "TX-05": {
+    "d": 123041,
+    "r": 130395,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87414,
+    "called": "R"
+   },
+   "TX-17": {
+    "d": 124469,
+    "r": 143558,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87424,
+    "called": "R"
+   },
+   "TX-11": {
+    "d": 94474,
+    "r": 138836,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87418,
+    "called": "R"
+   },
+   "AL-05": {
+    "d": 125311,
+    "r": 142386,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86904,
+    "called": "R"
+   },
+   "TX-15": {
+    "d": 126395,
+    "r": 76375,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87422,
+    "called": "D"
    },
    "KS-04": {
     "d": 114568,
@@ -2889,85 +2977,58 @@
     "raceId": 87168,
     "called": "R"
    },
-   "AL-07": {
-    "d": 174823,
-    "r": 77085,
-    "o": 0,
+   "AZ-01": {
+    "d": 185813,
+    "r": 161118,
+    "o": 7972,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86906,
+    "raceId": 86917,
     "called": "D"
    },
-   "TX-06": {
-    "d": 128566,
-    "r": 140111,
+   "KY-03": {
+    "d": 174775,
+    "r": 73717,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87415,
+    "raceId": 87170,
+    "called": "D"
+   },
+   "TX-25": {
+    "d": 123079,
+    "r": 142827,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87430,
     "called": "R"
    },
-   "TX-14": {
-    "d": 130169,
-    "r": 152776,
+   "TX-20": {
+    "d": 151058,
+    "r": 43562,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87421,
-    "called": "R"
+    "raceId": 87427,
+    "called": "D"
    },
-   "AL-06": {
-    "d": 111203,
-    "r": 150107,
+   "TX-30": {
+    "d": 187119,
+    "r": 39306,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86905,
-    "called": "R"
+    "raceId": 87432,
+    "called": "D"
    },
-   "TX-05": {
-    "d": 123041,
-    "r": 130395,
-    "o": 0,
+   "KY-06": {
+    "d": 138777,
+    "r": 114030,
+    "o": 10546,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87414,
-    "called": "R"
-   },
-   "TX-17": {
-    "d": 124469,
-    "r": 143558,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87424,
-    "called": "R"
-   },
-   "TX-11": {
-    "d": 94474,
-    "r": 138836,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87418,
-    "called": "R"
-   },
-   "AL-05": {
-    "d": 125311,
-    "r": 142386,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86904,
-    "called": "R"
-   },
-   "TX-15": {
-    "d": 126395,
-    "r": 76375,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87422,
+    "raceId": 87173,
     "called": "D"
    },
    "TX-19": {
@@ -3096,114 +3157,6 @@
     "raceId": 86920,
     "called": "D"
    },
-   "AZ-01": {
-    "d": 185813,
-    "r": 161118,
-    "o": 7972,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86917,
-    "called": "D"
-   },
-   "KY-03": {
-    "d": 174775,
-    "r": 73717,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87170,
-    "called": "D"
-   },
-   "TX-25": {
-    "d": 123079,
-    "r": 142827,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87430,
-    "called": "R"
-   },
-   "TX-20": {
-    "d": 151058,
-    "r": 43562,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87427,
-    "called": "D"
-   },
-   "TX-30": {
-    "d": 187119,
-    "r": 39306,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87432,
-    "called": "D"
-   },
-   "KY-06": {
-    "d": 138777,
-    "r": 114030,
-    "o": 10546,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87173,
-    "called": "D"
-   },
-   "MD-03": {
-    "d": 212087,
-    "r": 100088,
-    "o": 892,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87192,
-    "called": "D"
-   },
-   "TX-38": {
-    "d": 144833,
-    "r": 157590,
-    "o": 3455,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87437,
-    "called": "R"
-   },
-   "LA-03": {
-    "d": 85923,
-    "r": 144864,
-    "o": 4208,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87179,
-    "called": "R"
-   },
-   "SD-AL": {
-    "d": 109997,
-    "r": 195589,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87445,
-    "called": "R"
-   },
-   "TX-37": {
-    "d": 254957,
-    "r": 49469,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87436,
-    "called": "D"
-   },
-   "LA-02": {
-    "d": 192286,
-    "r": 36369,
-    "o": 11961,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87178,
-    "called": "D"
-   },
    "LA-06": {
     "d": 108505,
     "r": 150729,
@@ -3328,6 +3281,141 @@
     "raceId": 86922,
     "called": "D"
    },
+   "MD-03": {
+    "d": 212087,
+    "r": 100088,
+    "o": 892,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87192,
+    "called": "D"
+   },
+   "TX-38": {
+    "d": 144833,
+    "r": 157590,
+    "o": 3455,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87437,
+    "called": "R"
+   },
+   "LA-03": {
+    "d": 85923,
+    "r": 144864,
+    "o": 4208,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87179,
+    "called": "R"
+   },
+   "SD-AL": {
+    "d": 109997,
+    "r": 195589,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87445,
+    "called": "R"
+   },
+   "TX-37": {
+    "d": 254957,
+    "r": 49469,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87436,
+    "called": "D"
+   },
+   "LA-02": {
+    "d": 192286,
+    "r": 36369,
+    "o": 11961,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87178,
+    "called": "D"
+   },
+   "MD-04": {
+    "d": 182696,
+    "r": 12193,
+    "o": 9790,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87193,
+    "called": "D"
+   },
+   "UT-02": {
+    "d": 109840,
+    "r": 128179,
+    "o": 19795,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87458,
+    "called": "R"
+   },
+   "TN-08": {
+    "d": 102406,
+    "r": 114045,
+    "o": 4455,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87455,
+    "called": "R"
+   },
+   "MD-06": {
+    "d": 165031,
+    "r": 104682,
+    "o": 8473,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87195,
+    "called": "D"
+   },
+   "UT-01": {
+    "d": 181258,
+    "r": 66222,
+    "o": 9884,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87457,
+    "called": "D"
+   },
+   "MD-08": {
+    "d": 245949,
+    "r": 42947,
+    "o": 5672,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87197,
+    "called": "D"
+   },
+   "TN-02": {
+    "d": 103311,
+    "r": 144892,
+    "o": 2777,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87449,
+    "called": "R"
+   },
+   "TN-09": {
+    "d": 109429,
+    "r": 111968,
+    "o": 4217,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87456,
+    "called": "R"
+   },
+   "TN-04": {
+    "d": 95723,
+    "r": 95363,
+    "o": 4691,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87451,
+    "called": "D"
+   },
    "AR-02": {
     "d": 123567,
     "r": 127649,
@@ -3427,85 +3515,67 @@
     "raceId": 87452,
     "called": "R"
    },
-   "MD-04": {
-    "d": 182696,
-    "r": 12193,
-    "o": 9790,
+   "VA-06": {
+    "d": 144195,
+    "r": 177180,
+    "o": 625,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87193,
-    "called": "D"
-   },
-   "UT-02": {
-    "d": 109840,
-    "r": 128179,
-    "o": 19795,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87458,
+    "raceId": 87466,
     "called": "R"
    },
-   "TN-08": {
-    "d": 102406,
-    "r": 114045,
-    "o": 4455,
+   "MI-07": {
+    "d": 202761,
+    "r": 189490,
+    "o": 5235,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87455,
-    "called": "R"
-   },
-   "MD-06": {
-    "d": 165031,
-    "r": 104682,
-    "o": 8473,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87195,
+    "raceId": 87207,
     "called": "D"
    },
-   "UT-01": {
-    "d": 181258,
-    "r": 66222,
-    "o": 9884,
+   "AR-04": {
+    "d": 69376,
+    "r": 131513,
+    "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87457,
-    "called": "D"
-   },
-   "MD-08": {
-    "d": 245949,
-    "r": 42947,
-    "o": 5672,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87197,
-    "called": "D"
-   },
-   "TN-02": {
-    "d": 103311,
-    "r": 144892,
-    "o": 2777,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87449,
+    "raceId": 86948,
     "called": "R"
    },
-   "TN-09": {
-    "d": 109429,
-    "r": 111968,
-    "o": 4217,
+   "MI-09": {
+    "d": 137307,
+    "r": 247834,
+    "o": 10706,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87456,
+    "raceId": 87209,
     "called": "R"
    },
-   "TN-04": {
-    "d": 95723,
-    "r": 95363,
-    "o": 4691,
+   "VA-01": {
+    "d": 212154,
+    "r": 200047,
+    "o": 1021,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87451,
+    "raceId": 87461,
+    "called": "D"
+   },
+   "AR-03": {
+    "d": 96591,
+    "r": 127497,
+    "o": 8427,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86947,
+    "called": "R"
+   },
+   "MI-11": {
+    "d": 238750,
+    "r": 144529,
+    "o": 9022,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87211,
     "called": "D"
    },
    "VA-03": {
@@ -3624,123 +3694,6 @@
     "src": "civicapi",
     "raceId": 87205,
     "called": "R"
-   },
-   "VA-06": {
-    "d": 144195,
-    "r": 177180,
-    "o": 625,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87466,
-    "called": "R"
-   },
-   "MI-07": {
-    "d": 202761,
-    "r": 189490,
-    "o": 5235,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87207,
-    "called": "D"
-   },
-   "AR-04": {
-    "d": 69376,
-    "r": 131513,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86948,
-    "called": "R"
-   },
-   "MI-09": {
-    "d": 137307,
-    "r": 247834,
-    "o": 10706,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87209,
-    "called": "R"
-   },
-   "VA-01": {
-    "d": 212154,
-    "r": 200047,
-    "o": 1021,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87461,
-    "called": "D"
-   },
-   "AR-03": {
-    "d": 96591,
-    "r": 127497,
-    "o": 8427,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86947,
-    "called": "R"
-   },
-   "MI-11": {
-    "d": 238750,
-    "r": 144529,
-    "o": 9022,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87211,
-    "called": "D"
-   },
-   "VA-10": {
-    "d": 207223,
-    "r": 122089,
-    "o": 6802,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87470,
-    "called": "D"
-   },
-   "MN-01": {
-    "d": 163065,
-    "r": 162741,
-    "o": 391,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87221,
-    "called": "D"
-   },
-   "CA-13": {
-    "d": 110114,
-    "r": 65105,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86961,
-    "called": "D"
-   },
-   "MI-13": {
-    "d": 209882,
-    "r": 54484,
-    "o": 10826,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87213,
-    "called": "D"
-   },
-   "CA-15": {
-    "d": 197161,
-    "r": 49429,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86963,
-    "called": "D"
-   },
-   "CA-11": {
-    "d": 302174,
-    "r": 0,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86959,
-    "called": "D"
    },
    "CA-18": {
     "d": 146338,
@@ -3868,58 +3821,58 @@
     "raceId": 87474,
     "called": "R"
    },
-   "CA-27": {
-    "d": 149275,
-    "r": 83173,
+   "VA-10": {
+    "d": 207223,
+    "r": 122089,
+    "o": 6802,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87470,
+    "called": "D"
+   },
+   "MN-01": {
+    "d": 163065,
+    "r": 162741,
+    "o": 391,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87221,
+    "called": "D"
+   },
+   "CA-13": {
+    "d": 110114,
+    "r": 65105,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86976,
+    "raceId": 86961,
     "called": "D"
    },
-   "WI-02": {
-    "d": 317125,
+   "MI-13": {
+    "d": 209882,
+    "r": 54484,
+    "o": 10826,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87213,
+    "called": "D"
+   },
+   "CA-15": {
+    "d": 197161,
+    "r": 49429,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86963,
+    "called": "D"
+   },
+   "CA-11": {
+    "d": 302174,
     "r": 0,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87484,
-    "called": "D"
-   },
-   "CA-21": {
-    "d": 109894,
-    "r": 59097,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86970,
-    "called": "D"
-   },
-   "WI-04": {
-    "d": 211898,
-    "r": 46301,
-    "o": 6733,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87486,
-    "called": "D"
-   },
-   "WI-01": {
-    "d": 158839,
-    "r": 146885,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87483,
-    "called": "D"
-   },
-   "MN-04": {
-    "d": 245700,
-    "r": 90067,
-    "o": 477,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87224,
+    "raceId": 86959,
     "called": "D"
    },
    "CA-24": {
@@ -4048,41 +4001,59 @@
     "raceId": 86968,
     "called": "D"
    },
-   "TX-08": {
-    "d": 124840,
-    "r": 141874,
+   "CA-27": {
+    "d": 149275,
+    "r": 83173,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 56005,
-    "called": "R"
-   },
-   "CA-02": {
-    "d": 214892,
-    "r": 106990,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86979,
+    "raceId": 86976,
     "called": "D"
    },
-   "CA-33": {
-    "d": 141703,
-    "r": 63464,
+   "WI-02": {
+    "d": 317125,
+    "r": 0,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86983,
+    "raceId": 87484,
     "called": "D"
    },
-   "TX-04": {
-    "d": 134720,
-    "r": 171745,
+   "CA-21": {
+    "d": 109894,
+    "r": 59097,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 56004,
-    "called": "R"
+    "raceId": 86970,
+    "called": "D"
+   },
+   "WI-04": {
+    "d": 211898,
+    "r": 46301,
+    "o": 6733,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87486,
+    "called": "D"
+   },
+   "WI-01": {
+    "d": 158839,
+    "r": 146885,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87483,
+    "called": "D"
+   },
+   "MN-04": {
+    "d": 245700,
+    "r": 90067,
+    "o": 477,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87224,
+    "called": "D"
    },
    "CA-29": {
     "d": 175124,
@@ -4228,50 +4199,41 @@
     "raceId": 87489,
     "called": "R"
    },
-   "TX-22": {
-    "d": 140115,
-    "r": 150520,
+   "TX-08": {
+    "d": 124840,
+    "r": 141874,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 56008,
+    "raceId": 56005,
     "called": "R"
    },
-   "MT-01": {
-    "d": 135132,
-    "r": 124854,
-    "o": 7721,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87245,
-    "called": "D"
-   },
-   "CA-36": {
-    "d": 224286,
-    "r": 82807,
+   "CA-02": {
+    "d": 214892,
+    "r": 106990,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86986,
+    "raceId": 86979,
     "called": "D"
    },
-   "TX-21": {
-    "d": 163036,
-    "r": 194916,
+   "CA-33": {
+    "d": 141703,
+    "r": 63464,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 56007,
+    "raceId": 86983,
+    "called": "D"
+   },
+   "TX-04": {
+    "d": 134720,
+    "r": 171745,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 56004,
     "called": "R"
-   },
-   "VT-AL": {
-    "d": 198758,
-    "r": 94078,
-    "o": 11839,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87502,
-    "called": "D"
    },
    "CA-38": {
     "d": 145577,
@@ -4408,85 +4370,49 @@
     "raceId": 56011,
     "called": "D"
    },
-   "CA-49": {
-    "d": 193264,
-    "r": 131059,
+   "TX-22": {
+    "d": 140115,
+    "r": 150520,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87000,
-    "called": "D"
-   },
-   "CA-46": {
-    "d": 139833,
-    "r": 55585,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86997,
-    "called": "D"
-   },
-   "CA-41": {
-    "d": 171380,
-    "r": 82171,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86992,
-    "called": "D"
-   },
-   "NV-02": {
-    "d": 161624,
-    "r": 142761,
-    "o": 17636,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87257,
-    "called": "D"
-   },
-   "OK-02": {
-    "d": 61409,
-    "r": 144054,
-    "o": 6520,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87510,
+    "raceId": 56008,
     "called": "R"
    },
-   "NE-01": {
-    "d": 121416,
-    "r": 128955,
-    "o": 9266,
+   "MT-01": {
+    "d": 135132,
+    "r": 124854,
+    "o": 7721,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87251,
-    "called": "R"
-   },
-   "NV-01": {
-    "d": 140944,
-    "r": 89724,
-    "o": 7377,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87256,
+    "raceId": 87245,
     "called": "D"
    },
-   "NE-03": {
-    "d": 49109,
-    "r": 174552,
-    "o": 22172,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87253,
-    "called": "R"
-   },
-   "CA-42": {
-    "d": 175594,
-    "r": 107784,
+   "CA-36": {
+    "d": 224286,
+    "r": 82807,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86993,
+    "raceId": 86986,
+    "called": "D"
+   },
+   "TX-21": {
+    "d": 163036,
+    "r": 194916,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 56007,
+    "called": "R"
+   },
+   "VT-AL": {
+    "d": 198758,
+    "r": 94078,
+    "o": 11839,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87502,
     "called": "D"
    },
    "CA-48": {
@@ -4586,6 +4512,123 @@
     "pct": 100.0,
     "src": "civicapi",
     "raceId": 86995,
+    "called": "D"
+   },
+   "CA-49": {
+    "d": 193264,
+    "r": 131059,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87000,
+    "called": "D"
+   },
+   "CA-46": {
+    "d": 139833,
+    "r": 55585,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86997,
+    "called": "D"
+   },
+   "CA-41": {
+    "d": 171380,
+    "r": 82171,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86992,
+    "called": "D"
+   },
+   "NV-02": {
+    "d": 161624,
+    "r": 142761,
+    "o": 17636,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87257,
+    "called": "D"
+   },
+   "OK-02": {
+    "d": 61409,
+    "r": 144054,
+    "o": 6520,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87510,
+    "called": "R"
+   },
+   "NE-01": {
+    "d": 121416,
+    "r": 128955,
+    "o": 9266,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87251,
+    "called": "R"
+   },
+   "NV-01": {
+    "d": 140944,
+    "r": 89724,
+    "o": 7377,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87256,
+    "called": "D"
+   },
+   "NE-03": {
+    "d": 49109,
+    "r": 174552,
+    "o": 22172,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87253,
+    "called": "R"
+   },
+   "CA-42": {
+    "d": 175594,
+    "r": 107784,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86993,
+    "called": "D"
+   },
+   "CA-05": {
+    "d": 131717,
+    "r": 164788,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87005,
+    "called": "R"
+   },
+   "NV-03": {
+    "d": 161418,
+    "r": 103197,
+    "o": 6345,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87258,
+    "called": "D"
+   },
+   "CA-07": {
+    "d": 256153,
+    "r": 0,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87007,
+    "called": "D"
+   },
+   "WA-02": {
+    "d": 232074,
+    "r": 115410,
+    "o": 1377,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87515,
     "called": "D"
    },
    "CA-09": {
@@ -4732,114 +4775,6 @@
     "raceId": 87520,
     "called": "D"
    },
-   "CA-05": {
-    "d": 131717,
-    "r": 164788,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87005,
-    "called": "R"
-   },
-   "NV-03": {
-    "d": 161418,
-    "r": 103197,
-    "o": 6345,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87258,
-    "called": "D"
-   },
-   "CA-07": {
-    "d": 256153,
-    "r": 0,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87007,
-    "called": "D"
-   },
-   "WA-02": {
-    "d": 232074,
-    "r": 115410,
-    "o": 1377,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87515,
-    "called": "D"
-   },
-   "MA-04": {
-    "d": 201643,
-    "r": 100330,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87269,
-    "called": "D"
-   },
-   "CO-02": {
-    "d": 278547,
-    "r": 87372,
-    "o": 7078,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87011,
-    "called": "D"
-   },
-   "MA-06": {
-    "d": 211483,
-    "r": 121683,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87271,
-    "called": "D"
-   },
-   "MA-03": {
-    "d": 180235,
-    "r": 80639,
-    "o": 6727,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87268,
-    "called": "D"
-   },
-   "MA-08": {
-    "d": 204532,
-    "r": 77158,
-    "o": 11030,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87273,
-    "called": "D"
-   },
-   "CO-05": {
-    "d": 157803,
-    "r": 141986,
-    "o": 11485,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87014,
-    "called": "D"
-   },
-   "MA-02": {
-    "d": 198782,
-    "r": 0,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87267,
-    "called": "D"
-   },
-   "CO-07": {
-    "d": 230042,
-    "r": 136990,
-    "o": 11883,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87016,
-    "called": "D"
-   },
    "MA-01": {
     "d": 180528,
     "r": 0,
@@ -4937,6 +4872,87 @@
     "pct": 100.0,
     "src": "civicapi",
     "raceId": 87017,
+    "called": "D"
+   },
+   "MA-04": {
+    "d": 201643,
+    "r": 100330,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87269,
+    "called": "D"
+   },
+   "CO-02": {
+    "d": 278547,
+    "r": 87372,
+    "o": 7078,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87011,
+    "called": "D"
+   },
+   "MA-06": {
+    "d": 211483,
+    "r": 121683,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87271,
+    "called": "D"
+   },
+   "MA-03": {
+    "d": 180235,
+    "r": 80639,
+    "o": 6727,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87268,
+    "called": "D"
+   },
+   "MA-08": {
+    "d": 204532,
+    "r": 77158,
+    "o": 11030,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87273,
+    "called": "D"
+   },
+   "CO-05": {
+    "d": 157803,
+    "r": 141986,
+    "o": 11485,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87014,
+    "called": "D"
+   },
+   "MA-02": {
+    "d": 198782,
+    "r": 0,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87267,
+    "called": "D"
+   },
+   "CO-07": {
+    "d": 230042,
+    "r": 136990,
+    "o": 11883,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87016,
+    "called": "D"
+   },
+   "CT-05": {
+    "d": 146368,
+    "r": 106670,
+    "o": 62,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87025,
     "called": "D"
    },
    "NJ-03": {
@@ -5073,15 +5089,6 @@
     "src": "civicapi",
     "raceId": 87287,
     "called": "D"
-   },
-   "CT-05": {
-    "d": 146368,
-    "r": 106670,
-    "o": 62,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87025,
-    "called": "D"
    }
   },
   "count": 506,
@@ -5090,14 +5097,14 @@
    "mode": "filtered",
    "fetched": 572,
    "total": null,
-   "updated": "2026-12-20T05:00:02+00:00",
+   "updated": "2026-12-20T10:30:42+00:00",
    "final": true,
    "filters": {
     "senate": "US Senate",
     "governor": "Governor",
     "house": "House of Representatives"
    },
-   "started": "2026-12-20T04:59:58+00:00",
+   "started": "2026-12-20T10:30:36+00:00",
    "types": {
     "House of Representatives": 456,
     "Governor": 60,
@@ -5189,8 +5196,17 @@
   }
  },
  "results": {
-  "updated": "2026-12-20T05:00:15+00:00",
+  "updated": "2026-12-20T10:30:42+00:00",
   "races": {
+   "OK-GOV": {
+    "d": 514776,
+    "r": 582039,
+    "o": 24115,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87582,
+    "called": "R"
+   },
    "SD-GOV": {
     "d": 111161,
     "r": 193335,
@@ -5353,267 +5369,6 @@
     "raceId": 87375,
     "called": "D"
    },
-   "OK-GOV": {
-    "d": 514776,
-    "r": 582039,
-    "o": 24115,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87582,
-    "called": "R"
-   },
-   "AK-SEN": {
-    "d": 144583,
-    "r": 138129,
-    "o": 4767,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86916,
-    "called": "D"
-   },
-   "IL-SEN": {
-    "d": 2617077,
-    "r": 1531417,
-    "o": 67264,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87129,
-    "called": "D"
-   },
-   "ME-SEN": {
-    "d": 376070,
-    "r": 332806,
-    "o": 882,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87188,
-    "called": "D"
-   },
-   "SC-SEN": {
-    "d": 1044033,
-    "r": 952308,
-    "o": 45324,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87409,
-    "called": "D"
-   },
-   "NC-SEN": {
-    "d": 2480640,
-    "r": 1648870,
-    "o": 92794,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87346,
-    "called": "D"
-   },
-   "KY-SEN": {
-    "d": 611987,
-    "r": 784000,
-    "o": 29898,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87174,
-    "called": "R"
-   },
-   "RI-SEN": {
-    "d": 240707,
-    "r": 105459,
-    "o": 14258,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87396,
-    "called": "D"
-   },
-   "NJ-SEN": {
-    "d": 1873468,
-    "r": 1038585,
-    "o": 81906,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87302,
-    "called": "D"
-   },
-   "SD-SEN": {
-    "d": 0,
-    "r": 184590,
-    "o": 120513,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87446,
-    "called": "R"
-   },
-   "KS-SEN": {
-    "d": 561143,
-    "r": 505558,
-    "o": 33195,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87162,
-    "called": "D"
-   },
-   "ID-SEN": {
-    "d": 0,
-    "r": 402983,
-    "o": 310298,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87103,
-    "called": "R"
-   },
-   "TX-SEN": {
-    "d": 5459324,
-    "r": 4256328,
-    "o": 200387,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87438,
-    "called": "D"
-   },
-   "MS-SEN": {
-    "d": 480153,
-    "r": 472122,
-    "o": 20469,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 81004,
-    "called": "D"
-   },
-   "FL-SEN": {
-    "d": 3974763,
-    "r": 4211592,
-    "o": 94675,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87068,
-    "called": "R"
-   },
-   "AR-SEN": {
-    "d": 377108,
-    "r": 481495,
-    "o": 29539,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86949,
-    "called": "R"
-   },
-   "AL-SEN": {
-    "d": 759018,
-    "r": 918207,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86907,
-    "called": "R"
-   },
-   "OR-SEN": {
-    "d": 1143859,
-    "r": 759109,
-    "o": 66244,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87374,
-    "called": "D"
-   },
-   "LA-SEN": {
-    "d": 720516,
-    "r": 746466,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87183,
-    "called": "R"
-   },
-   "IA-SEN": {
-    "d": 688613,
-    "r": 631276,
-    "o": 43482,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87151,
-    "called": "D"
-   },
-   "GA-SEN": {
-    "d": 2469059,
-    "r": 1713673,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87087,
-    "called": "D"
-   },
-   "FL-08": {
-    "d": 149667,
-    "r": 169928,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87047,
-    "called": "R"
-   },
-   "FL-04": {
-    "d": 144926,
-    "r": 151217,
-    "o": 5030,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87043,
-    "called": "R"
-   },
-   "FL-10": {
-    "d": 0,
-    "r": 0,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87049,
-    "called": "D"
-   },
-   "FL-06": {
-    "d": 132376,
-    "r": 195388,
-    "o": 4057,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87045,
-    "called": "R"
-   },
-   "NJ-08": {
-    "d": 112422,
-    "r": 0,
-    "o": 15333,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87297,
-    "called": "D"
-   },
-   "NY-01": {
-    "d": 145869,
-    "r": 152546,
-    "o": 170,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87303,
-    "called": "R"
-   },
-   "NJ-10": {
-    "d": 156778,
-    "r": 28198,
-    "o": 92,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87299,
-    "called": "D"
-   },
-   "FL-01": {
-    "d": 103752,
-    "r": 181952,
-    "o": 5337,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87040,
-    "called": "R"
-   },
    "NY-03": {
     "d": 141870,
     "r": 115330,
@@ -5722,6 +5477,312 @@
     "raceId": 87041,
     "called": "R"
    },
+   "FL-08": {
+    "d": 149667,
+    "r": 169928,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87047,
+    "called": "R"
+   },
+   "FL-04": {
+    "d": 144926,
+    "r": 151217,
+    "o": 5030,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87043,
+    "called": "R"
+   },
+   "FL-10": {
+    "d": 0,
+    "r": 0,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87049,
+    "called": "D"
+   },
+   "FL-06": {
+    "d": 132376,
+    "r": 195388,
+    "o": 4057,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87045,
+    "called": "R"
+   },
+   "NJ-08": {
+    "d": 112422,
+    "r": 0,
+    "o": 15333,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87297,
+    "called": "D"
+   },
+   "NY-01": {
+    "d": 145869,
+    "r": 152546,
+    "o": 170,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87303,
+    "called": "R"
+   },
+   "NJ-10": {
+    "d": 156778,
+    "r": 28198,
+    "o": 92,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87299,
+    "called": "D"
+   },
+   "FL-01": {
+    "d": 103752,
+    "r": 181952,
+    "o": 5337,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87040,
+    "called": "R"
+   },
+   "TX-SEN": {
+    "d": 5459324,
+    "r": 4256328,
+    "o": 200387,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87438,
+    "called": "D"
+   },
+   "MS-SEN": {
+    "d": 480153,
+    "r": 472122,
+    "o": 20469,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 81004,
+    "called": "D"
+   },
+   "FL-SEN": {
+    "d": 3974763,
+    "r": 4211592,
+    "o": 94675,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87068,
+    "called": "R"
+   },
+   "AR-SEN": {
+    "d": 377108,
+    "r": 481495,
+    "o": 29539,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86949,
+    "called": "R"
+   },
+   "AL-SEN": {
+    "d": 759018,
+    "r": 918207,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86907,
+    "called": "R"
+   },
+   "OR-SEN": {
+    "d": 1143859,
+    "r": 759109,
+    "o": 66244,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87374,
+    "called": "D"
+   },
+   "LA-SEN": {
+    "d": 720516,
+    "r": 746466,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87183,
+    "called": "R"
+   },
+   "IA-SEN": {
+    "d": 688613,
+    "r": 631276,
+    "o": 43482,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87151,
+    "called": "D"
+   },
+   "GA-SEN": {
+    "d": 2469059,
+    "r": 1713673,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87087,
+    "called": "D"
+   },
+   "AK-SEN": {
+    "d": 144583,
+    "r": 138129,
+    "o": 4767,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86916,
+    "called": "D"
+   },
+   "IL-SEN": {
+    "d": 2617077,
+    "r": 1531417,
+    "o": 67264,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87129,
+    "called": "D"
+   },
+   "ME-SEN": {
+    "d": 376070,
+    "r": 332806,
+    "o": 882,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87188,
+    "called": "D"
+   },
+   "SC-SEN": {
+    "d": 1044033,
+    "r": 952308,
+    "o": 45324,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87409,
+    "called": "D"
+   },
+   "NC-SEN": {
+    "d": 2480640,
+    "r": 1648870,
+    "o": 92794,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87346,
+    "called": "D"
+   },
+   "KY-SEN": {
+    "d": 611987,
+    "r": 784000,
+    "o": 29898,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87174,
+    "called": "R"
+   },
+   "RI-SEN": {
+    "d": 240707,
+    "r": 105459,
+    "o": 14258,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87396,
+    "called": "D"
+   },
+   "NJ-SEN": {
+    "d": 1873468,
+    "r": 1038585,
+    "o": 81906,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87302,
+    "called": "D"
+   },
+   "SD-SEN": {
+    "d": 0,
+    "r": 184590,
+    "o": 120513,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87446,
+    "called": "R"
+   },
+   "KS-SEN": {
+    "d": 561143,
+    "r": 505558,
+    "o": 33195,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87162,
+    "called": "D"
+   },
+   "ID-SEN": {
+    "d": 0,
+    "r": 402983,
+    "o": 310298,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87103,
+    "called": "R"
+   },
+   "NH-SEN": {
+    "d": 355898,
+    "r": 268559,
+    "o": 12867,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87283,
+    "called": "D"
+   },
+   "MT-SEN": {
+    "d": 59984,
+    "r": 235693,
+    "o": 193592,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87247,
+    "called": "R"
+   },
+   "WV-SEN": {
+    "d": 173656,
+    "r": 266772,
+    "o": 17183,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87477,
+    "called": "R"
+   },
+   "NM-SEN": {
+    "d": 459052,
+    "r": 266524,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87288,
+    "called": "D"
+   },
+   "NE-SEN": {
+    "d": 0,
+    "r": 382401,
+    "o": 384801,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87254,
+    "called": "R"
+   },
+   "MI-SEN": {
+    "d": 2508410,
+    "r": 2173412,
+    "o": 99241,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87214,
+    "called": "D"
+   },
    "MA-SEN": {
     "d": 1718276,
     "r": 855969,
@@ -5802,96 +5863,6 @@
     "src": "civicapi",
     "raceId": 87475,
     "called": "R"
-   },
-   "NH-SEN": {
-    "d": 355898,
-    "r": 268559,
-    "o": 12867,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87283,
-    "called": "D"
-   },
-   "MT-SEN": {
-    "d": 59984,
-    "r": 235693,
-    "o": 193592,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87247,
-    "called": "R"
-   },
-   "WV-SEN": {
-    "d": 173656,
-    "r": 266772,
-    "o": 17183,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87477,
-    "called": "R"
-   },
-   "NM-SEN": {
-    "d": 459052,
-    "r": 266524,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87288,
-    "called": "D"
-   },
-   "NE-SEN": {
-    "d": 0,
-    "r": 382401,
-    "o": 384801,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87254,
-    "called": "R"
-   },
-   "MI-SEN": {
-    "d": 2508410,
-    "r": 2173412,
-    "o": 99241,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87214,
-    "called": "D"
-   },
-   "NH-GOV": {
-    "d": 296773,
-    "r": 324846,
-    "o": 10362,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87284,
-    "called": "R"
-   },
-   "AK-GOV": {
-    "d": 145546,
-    "r": 138531,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 148898,
-    "called": "D"
-   },
-   "CO-GOV": {
-    "d": 1639208,
-    "r": 890538,
-    "o": 151681,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87018,
-    "called": "D"
-   },
-   "MN-GOV": {
-    "d": 1570672,
-    "r": 1206705,
-    "o": 53890,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87230,
-    "called": "D"
    },
    "NM-GOV": {
     "d": 416455,
@@ -6009,6 +5980,42 @@
     "src": "civicapi",
     "raceId": 87476,
     "called": "R"
+   },
+   "NH-GOV": {
+    "d": 296773,
+    "r": 324846,
+    "o": 10362,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87284,
+    "called": "R"
+   },
+   "AK-GOV": {
+    "d": 145546,
+    "r": 138531,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 148898,
+    "called": "D"
+   },
+   "CO-GOV": {
+    "d": 1639208,
+    "r": 890538,
+    "o": 151681,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87018,
+    "called": "D"
+   },
+   "MN-GOV": {
+    "d": 1570672,
+    "r": 1206705,
+    "o": 53890,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87230,
+    "called": "D"
    },
    "FL-21": {
     "d": 153268,
@@ -6190,87 +6197,6 @@
     "raceId": 87051,
     "called": "R"
    },
-   "NY-22": {
-    "d": 161708,
-    "r": 114691,
-    "o": 221,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87324,
-    "called": "D"
-   },
-   "NY-18": {
-    "d": 169001,
-    "r": 99621,
-    "o": 194,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87320,
-    "called": "D"
-   },
-   "FL-22": {
-    "d": 153183,
-    "r": 141943,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87061,
-    "called": "D"
-   },
-   "NY-26": {
-    "d": 167886,
-    "r": 85536,
-    "o": 383,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87328,
-    "called": "D"
-   },
-   "NY-20": {
-    "d": 185280,
-    "r": 104941,
-    "o": 255,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87322,
-    "called": "D"
-   },
-   "FL-24": {
-    "d": 164895,
-    "r": 39547,
-    "o": 420,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87063,
-    "called": "D"
-   },
-   "NY-23": {
-    "d": 121908,
-    "r": 183963,
-    "o": 149,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87325,
-    "called": "R"
-   },
-   "FL-26": {
-    "d": 112899,
-    "r": 114581,
-    "o": 2352,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87065,
-    "called": "R"
-   },
-   "NY-15": {
-    "d": 93812,
-    "r": 13004,
-    "o": 15353,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87317,
-    "called": "D"
-   },
    "FL-28": {
     "d": 107917,
     "r": 125037,
@@ -6370,58 +6296,85 @@
     "raceId": 87318,
     "called": "D"
    },
-   "GA-09": {
-    "d": 125653,
-    "r": 182986,
+   "NY-22": {
+    "d": 161708,
+    "r": 114691,
+    "o": 221,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87324,
+    "called": "D"
+   },
+   "NY-18": {
+    "d": 169001,
+    "r": 99621,
+    "o": 194,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87320,
+    "called": "D"
+   },
+   "FL-22": {
+    "d": 153183,
+    "r": 141943,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87081,
+    "raceId": 87061,
+    "called": "D"
+   },
+   "NY-26": {
+    "d": 167886,
+    "r": 85536,
+    "o": 383,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87328,
+    "called": "D"
+   },
+   "NY-20": {
+    "d": 185280,
+    "r": 104941,
+    "o": 255,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87322,
+    "called": "D"
+   },
+   "FL-24": {
+    "d": 164895,
+    "r": 39547,
+    "o": 420,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87063,
+    "called": "D"
+   },
+   "NY-23": {
+    "d": 121908,
+    "r": 183963,
+    "o": 149,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87325,
     "called": "R"
    },
-   "NC-02": {
-    "d": 246446,
-    "r": 76976,
-    "o": 4834,
+   "FL-26": {
+    "d": 112899,
+    "r": 114581,
+    "o": 2352,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87333,
-    "called": "D"
-   },
-   "GA-11": {
-    "d": 146967,
-    "r": 182230,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87083,
+    "raceId": 87065,
     "called": "R"
    },
-   "NC-04": {
-    "d": 284548,
-    "r": 68019,
-    "o": 7004,
+   "NY-15": {
+    "d": 93812,
+    "r": 13004,
+    "o": 15353,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87335,
-    "called": "D"
-   },
-   "GA-04": {
-    "d": 217340,
-    "r": 45644,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87076,
-    "called": "D"
-   },
-   "NC-06": {
-    "d": 140707,
-    "r": 134103,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87337,
+    "raceId": 87317,
     "called": "D"
    },
    "GA-06": {
@@ -6550,49 +6503,58 @@
     "raceId": 87075,
     "called": "R"
    },
-   "OH-06": {
-    "d": 107310,
-    "r": 163675,
+   "GA-09": {
+    "d": 125653,
+    "r": 182986,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87355,
+    "raceId": 87081,
     "called": "R"
    },
-   "OH-01": {
-    "d": 176453,
-    "r": 139343,
-    "o": 8675,
+   "NC-02": {
+    "d": 246446,
+    "r": 76976,
+    "o": 4834,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87350,
+    "raceId": 87333,
     "called": "D"
    },
-   "NC-10": {
-    "d": 144081,
-    "r": 146590,
-    "o": 4710,
+   "GA-11": {
+    "d": 146967,
+    "r": 182230,
+    "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87341,
+    "raceId": 87083,
     "called": "R"
    },
-   "HI-01": {
-    "d": 126337,
-    "r": 40308,
-    "o": 9359,
+   "NC-04": {
+    "d": 284548,
+    "r": 68019,
+    "o": 7004,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87098,
+    "raceId": 87335,
     "called": "D"
    },
-   "NC-13": {
-    "d": 160860,
-    "r": 152864,
-    "o": 4511,
+   "GA-04": {
+    "d": 217340,
+    "r": 45644,
+    "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87344,
+    "raceId": 87076,
+    "called": "D"
+   },
+   "NC-06": {
+    "d": 140707,
+    "r": 134103,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87337,
     "called": "D"
    },
    "OH-07": {
@@ -6730,6 +6692,114 @@
     "raceId": 87343,
     "called": "D"
    },
+   "OH-06": {
+    "d": 107310,
+    "r": 163675,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87355,
+    "called": "R"
+   },
+   "OH-01": {
+    "d": 176453,
+    "r": 139343,
+    "o": 8675,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87350,
+    "called": "D"
+   },
+   "NC-10": {
+    "d": 144081,
+    "r": 146590,
+    "o": 4710,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87341,
+    "called": "R"
+   },
+   "HI-01": {
+    "d": 126337,
+    "r": 40308,
+    "o": 9359,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87098,
+    "called": "D"
+   },
+   "NC-13": {
+    "d": 160860,
+    "r": 152864,
+    "o": 4511,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87344,
+    "called": "D"
+   },
+   "OR-05": {
+    "d": 196049,
+    "r": 159425,
+    "o": 8386,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87372,
+    "called": "D"
+   },
+   "IL-02": {
+    "d": 160955,
+    "r": 57484,
+    "o": 7,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87113,
+    "called": "D"
+   },
+   "ID-02": {
+    "d": 133156,
+    "r": 170868,
+    "o": 26643,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87105,
+    "called": "R"
+   },
+   "IL-04": {
+    "d": 117273,
+    "r": 25936,
+    "o": 21052,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87115,
+    "called": "D"
+   },
+   "OH-15": {
+    "d": 149287,
+    "r": 130225,
+    "o": 8244,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87364,
+    "called": "D"
+   },
+   "OH-10": {
+    "d": 149024,
+    "r": 144086,
+    "o": 8906,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87359,
+    "called": "D"
+   },
+   "IL-06": {
+    "d": 169468,
+    "r": 99524,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87117,
+    "called": "D"
+   },
    "OR-02": {
     "d": 118917,
     "r": 189959,
@@ -6847,67 +6917,49 @@
     "raceId": 87363,
     "called": "R"
    },
-   "OR-05": {
-    "d": 196049,
-    "r": 159425,
-    "o": 8386,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87372,
-    "called": "D"
-   },
-   "IL-02": {
-    "d": 160955,
-    "r": 57484,
-    "o": 7,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87113,
-    "called": "D"
-   },
-   "ID-02": {
-    "d": 133156,
-    "r": 170868,
-    "o": 26643,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87105,
-    "called": "R"
-   },
-   "IL-04": {
-    "d": 117273,
-    "r": 25936,
-    "o": 21052,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87115,
-    "called": "D"
-   },
-   "OH-15": {
-    "d": 149287,
-    "r": 130225,
-    "o": 8244,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87364,
-    "called": "D"
-   },
-   "OH-10": {
-    "d": 149024,
-    "r": 144086,
-    "o": 8906,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87359,
-    "called": "D"
-   },
-   "IL-06": {
-    "d": 169468,
-    "r": 99524,
+   "PA-07": {
+    "d": 166671,
+    "r": 129431,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87117,
+    "raceId": 87382,
+    "called": "D"
+   },
+   "IL-12": {
+    "d": 86102,
+    "r": 196095,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87123,
+    "called": "R"
+   },
+   "IL-08": {
+    "d": 140071,
+    "r": 77335,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87119,
+    "called": "D"
+   },
+   "PA-09": {
+    "d": 104028,
+    "r": 165751,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87384,
+    "called": "R"
+   },
+   "IL-14": {
+    "d": 156983,
+    "r": 92673,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87125,
     "called": "D"
    },
    "PA-02": {
@@ -7045,49 +7097,22 @@
     "raceId": 87121,
     "called": "D"
    },
-   "PA-07": {
-    "d": 166671,
-    "r": 129431,
+   "IN-05": {
+    "d": 134511,
+    "r": 125884,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87382,
+    "raceId": 87139,
     "called": "D"
    },
-   "IL-12": {
-    "d": 86102,
-    "r": 196095,
-    "o": 0,
+   "IN-01": {
+    "d": 142270,
+    "r": 83468,
+    "o": 67,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87123,
-    "called": "R"
-   },
-   "IL-08": {
-    "d": 140071,
-    "r": 77335,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87119,
-    "called": "D"
-   },
-   "PA-09": {
-    "d": 104028,
-    "r": 165751,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87384,
-    "called": "R"
-   },
-   "IL-14": {
-    "d": 156983,
-    "r": 92673,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87125,
+    "raceId": 87135,
     "called": "D"
    },
    "IN-08": {
@@ -7252,23 +7277,32 @@
     "raceId": 87387,
     "called": "D"
    },
-   "IN-05": {
-    "d": 134511,
-    "r": 125884,
+   "AL-01": {
+    "d": 95812,
+    "r": 137578,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87139,
-    "called": "D"
+    "raceId": 86900,
+    "called": "R"
    },
-   "IN-01": {
-    "d": 142270,
-    "r": 83468,
-    "o": 67,
+   "IA-03": {
+    "d": 189435,
+    "r": 163687,
+    "o": 869,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87135,
+    "raceId": 87149,
     "called": "D"
+   },
+   "MS-03": {
+    "d": 106650,
+    "r": 147295,
+    "o": 3225,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 81002,
+    "called": "R"
    },
    "AL-03": {
     "d": 80124,
@@ -7423,32 +7457,86 @@
     "raceId": 87147,
     "called": "D"
    },
-   "AL-01": {
-    "d": 95812,
-    "r": 137578,
+   "AL-07": {
+    "d": 174823,
+    "r": 77085,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86900,
-    "called": "R"
-   },
-   "IA-03": {
-    "d": 189435,
-    "r": 163687,
-    "o": 869,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87149,
+    "raceId": 86906,
     "called": "D"
    },
-   "MS-03": {
-    "d": 106650,
-    "r": 147295,
-    "o": 3225,
+   "TX-06": {
+    "d": 128566,
+    "r": 140111,
+    "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 81002,
+    "raceId": 87415,
     "called": "R"
+   },
+   "TX-14": {
+    "d": 130169,
+    "r": 152776,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87421,
+    "called": "R"
+   },
+   "AL-06": {
+    "d": 111203,
+    "r": 150107,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86905,
+    "called": "R"
+   },
+   "TX-05": {
+    "d": 123041,
+    "r": 130395,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87414,
+    "called": "R"
+   },
+   "TX-17": {
+    "d": 124469,
+    "r": 143558,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87424,
+    "called": "R"
+   },
+   "TX-11": {
+    "d": 94474,
+    "r": 138836,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87418,
+    "called": "R"
+   },
+   "AL-05": {
+    "d": 125311,
+    "r": 142386,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86904,
+    "called": "R"
+   },
+   "TX-15": {
+    "d": 126395,
+    "r": 76375,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87422,
+    "called": "D"
    },
    "KS-04": {
     "d": 114568,
@@ -7549,85 +7637,58 @@
     "raceId": 87168,
     "called": "R"
    },
-   "AL-07": {
-    "d": 174823,
-    "r": 77085,
-    "o": 0,
+   "AZ-01": {
+    "d": 185813,
+    "r": 161118,
+    "o": 7972,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86906,
+    "raceId": 86917,
     "called": "D"
    },
-   "TX-06": {
-    "d": 128566,
-    "r": 140111,
+   "KY-03": {
+    "d": 174775,
+    "r": 73717,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87415,
+    "raceId": 87170,
+    "called": "D"
+   },
+   "TX-25": {
+    "d": 123079,
+    "r": 142827,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87430,
     "called": "R"
    },
-   "TX-14": {
-    "d": 130169,
-    "r": 152776,
+   "TX-20": {
+    "d": 151058,
+    "r": 43562,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87421,
-    "called": "R"
+    "raceId": 87427,
+    "called": "D"
    },
-   "AL-06": {
-    "d": 111203,
-    "r": 150107,
+   "TX-30": {
+    "d": 187119,
+    "r": 39306,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86905,
-    "called": "R"
+    "raceId": 87432,
+    "called": "D"
    },
-   "TX-05": {
-    "d": 123041,
-    "r": 130395,
-    "o": 0,
+   "KY-06": {
+    "d": 138777,
+    "r": 114030,
+    "o": 10546,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87414,
-    "called": "R"
-   },
-   "TX-17": {
-    "d": 124469,
-    "r": 143558,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87424,
-    "called": "R"
-   },
-   "TX-11": {
-    "d": 94474,
-    "r": 138836,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87418,
-    "called": "R"
-   },
-   "AL-05": {
-    "d": 125311,
-    "r": 142386,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86904,
-    "called": "R"
-   },
-   "TX-15": {
-    "d": 126395,
-    "r": 76375,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87422,
+    "raceId": 87173,
     "called": "D"
    },
    "TX-19": {
@@ -7756,114 +7817,6 @@
     "raceId": 86920,
     "called": "D"
    },
-   "AZ-01": {
-    "d": 185813,
-    "r": 161118,
-    "o": 7972,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86917,
-    "called": "D"
-   },
-   "KY-03": {
-    "d": 174775,
-    "r": 73717,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87170,
-    "called": "D"
-   },
-   "TX-25": {
-    "d": 123079,
-    "r": 142827,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87430,
-    "called": "R"
-   },
-   "TX-20": {
-    "d": 151058,
-    "r": 43562,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87427,
-    "called": "D"
-   },
-   "TX-30": {
-    "d": 187119,
-    "r": 39306,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87432,
-    "called": "D"
-   },
-   "KY-06": {
-    "d": 138777,
-    "r": 114030,
-    "o": 10546,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87173,
-    "called": "D"
-   },
-   "MD-03": {
-    "d": 212087,
-    "r": 100088,
-    "o": 892,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87192,
-    "called": "D"
-   },
-   "TX-38": {
-    "d": 144833,
-    "r": 157590,
-    "o": 3455,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87437,
-    "called": "R"
-   },
-   "LA-03": {
-    "d": 85923,
-    "r": 144864,
-    "o": 4208,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87179,
-    "called": "R"
-   },
-   "SD-AL": {
-    "d": 109997,
-    "r": 195589,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87445,
-    "called": "R"
-   },
-   "TX-37": {
-    "d": 254957,
-    "r": 49469,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87436,
-    "called": "D"
-   },
-   "LA-02": {
-    "d": 192286,
-    "r": 36369,
-    "o": 11961,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87178,
-    "called": "D"
-   },
    "LA-06": {
     "d": 108505,
     "r": 150729,
@@ -7988,6 +7941,141 @@
     "raceId": 86922,
     "called": "D"
    },
+   "MD-03": {
+    "d": 212087,
+    "r": 100088,
+    "o": 892,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87192,
+    "called": "D"
+   },
+   "TX-38": {
+    "d": 144833,
+    "r": 157590,
+    "o": 3455,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87437,
+    "called": "R"
+   },
+   "LA-03": {
+    "d": 85923,
+    "r": 144864,
+    "o": 4208,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87179,
+    "called": "R"
+   },
+   "SD-AL": {
+    "d": 109997,
+    "r": 195589,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87445,
+    "called": "R"
+   },
+   "TX-37": {
+    "d": 254957,
+    "r": 49469,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87436,
+    "called": "D"
+   },
+   "LA-02": {
+    "d": 192286,
+    "r": 36369,
+    "o": 11961,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87178,
+    "called": "D"
+   },
+   "MD-04": {
+    "d": 182696,
+    "r": 12193,
+    "o": 9790,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87193,
+    "called": "D"
+   },
+   "UT-02": {
+    "d": 109840,
+    "r": 128179,
+    "o": 19795,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87458,
+    "called": "R"
+   },
+   "TN-08": {
+    "d": 102406,
+    "r": 114045,
+    "o": 4455,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87455,
+    "called": "R"
+   },
+   "MD-06": {
+    "d": 165031,
+    "r": 104682,
+    "o": 8473,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87195,
+    "called": "D"
+   },
+   "UT-01": {
+    "d": 181258,
+    "r": 66222,
+    "o": 9884,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87457,
+    "called": "D"
+   },
+   "MD-08": {
+    "d": 245949,
+    "r": 42947,
+    "o": 5672,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87197,
+    "called": "D"
+   },
+   "TN-02": {
+    "d": 103311,
+    "r": 144892,
+    "o": 2777,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87449,
+    "called": "R"
+   },
+   "TN-09": {
+    "d": 109429,
+    "r": 111968,
+    "o": 4217,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87456,
+    "called": "R"
+   },
+   "TN-04": {
+    "d": 95723,
+    "r": 95363,
+    "o": 4691,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87451,
+    "called": "D"
+   },
    "AR-02": {
     "d": 123567,
     "r": 127649,
@@ -8087,85 +8175,67 @@
     "raceId": 87452,
     "called": "R"
    },
-   "MD-04": {
-    "d": 182696,
-    "r": 12193,
-    "o": 9790,
+   "VA-06": {
+    "d": 144195,
+    "r": 177180,
+    "o": 625,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87193,
-    "called": "D"
-   },
-   "UT-02": {
-    "d": 109840,
-    "r": 128179,
-    "o": 19795,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87458,
+    "raceId": 87466,
     "called": "R"
    },
-   "TN-08": {
-    "d": 102406,
-    "r": 114045,
-    "o": 4455,
+   "MI-07": {
+    "d": 202761,
+    "r": 189490,
+    "o": 5235,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87455,
-    "called": "R"
-   },
-   "MD-06": {
-    "d": 165031,
-    "r": 104682,
-    "o": 8473,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87195,
+    "raceId": 87207,
     "called": "D"
    },
-   "UT-01": {
-    "d": 181258,
-    "r": 66222,
-    "o": 9884,
+   "AR-04": {
+    "d": 69376,
+    "r": 131513,
+    "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87457,
-    "called": "D"
-   },
-   "MD-08": {
-    "d": 245949,
-    "r": 42947,
-    "o": 5672,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87197,
-    "called": "D"
-   },
-   "TN-02": {
-    "d": 103311,
-    "r": 144892,
-    "o": 2777,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87449,
+    "raceId": 86948,
     "called": "R"
    },
-   "TN-09": {
-    "d": 109429,
-    "r": 111968,
-    "o": 4217,
+   "MI-09": {
+    "d": 137307,
+    "r": 247834,
+    "o": 10706,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87456,
+    "raceId": 87209,
     "called": "R"
    },
-   "TN-04": {
-    "d": 95723,
-    "r": 95363,
-    "o": 4691,
+   "VA-01": {
+    "d": 212154,
+    "r": 200047,
+    "o": 1021,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87451,
+    "raceId": 87461,
+    "called": "D"
+   },
+   "AR-03": {
+    "d": 96591,
+    "r": 127497,
+    "o": 8427,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86947,
+    "called": "R"
+   },
+   "MI-11": {
+    "d": 238750,
+    "r": 144529,
+    "o": 9022,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87211,
     "called": "D"
    },
    "VA-03": {
@@ -8284,123 +8354,6 @@
     "src": "civicapi",
     "raceId": 87205,
     "called": "R"
-   },
-   "VA-06": {
-    "d": 144195,
-    "r": 177180,
-    "o": 625,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87466,
-    "called": "R"
-   },
-   "MI-07": {
-    "d": 202761,
-    "r": 189490,
-    "o": 5235,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87207,
-    "called": "D"
-   },
-   "AR-04": {
-    "d": 69376,
-    "r": 131513,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86948,
-    "called": "R"
-   },
-   "MI-09": {
-    "d": 137307,
-    "r": 247834,
-    "o": 10706,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87209,
-    "called": "R"
-   },
-   "VA-01": {
-    "d": 212154,
-    "r": 200047,
-    "o": 1021,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87461,
-    "called": "D"
-   },
-   "AR-03": {
-    "d": 96591,
-    "r": 127497,
-    "o": 8427,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86947,
-    "called": "R"
-   },
-   "MI-11": {
-    "d": 238750,
-    "r": 144529,
-    "o": 9022,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87211,
-    "called": "D"
-   },
-   "VA-10": {
-    "d": 207223,
-    "r": 122089,
-    "o": 6802,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87470,
-    "called": "D"
-   },
-   "MN-01": {
-    "d": 163065,
-    "r": 162741,
-    "o": 391,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87221,
-    "called": "D"
-   },
-   "CA-13": {
-    "d": 110114,
-    "r": 65105,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86961,
-    "called": "D"
-   },
-   "MI-13": {
-    "d": 209882,
-    "r": 54484,
-    "o": 10826,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87213,
-    "called": "D"
-   },
-   "CA-15": {
-    "d": 197161,
-    "r": 49429,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86963,
-    "called": "D"
-   },
-   "CA-11": {
-    "d": 302174,
-    "r": 0,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86959,
-    "called": "D"
    },
    "CA-18": {
     "d": 146338,
@@ -8528,58 +8481,58 @@
     "raceId": 87474,
     "called": "R"
    },
-   "CA-27": {
-    "d": 149275,
-    "r": 83173,
+   "VA-10": {
+    "d": 207223,
+    "r": 122089,
+    "o": 6802,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87470,
+    "called": "D"
+   },
+   "MN-01": {
+    "d": 163065,
+    "r": 162741,
+    "o": 391,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87221,
+    "called": "D"
+   },
+   "CA-13": {
+    "d": 110114,
+    "r": 65105,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86976,
+    "raceId": 86961,
     "called": "D"
    },
-   "WI-02": {
-    "d": 317125,
+   "MI-13": {
+    "d": 209882,
+    "r": 54484,
+    "o": 10826,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87213,
+    "called": "D"
+   },
+   "CA-15": {
+    "d": 197161,
+    "r": 49429,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86963,
+    "called": "D"
+   },
+   "CA-11": {
+    "d": 302174,
     "r": 0,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87484,
-    "called": "D"
-   },
-   "CA-21": {
-    "d": 109894,
-    "r": 59097,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86970,
-    "called": "D"
-   },
-   "WI-04": {
-    "d": 211898,
-    "r": 46301,
-    "o": 6733,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87486,
-    "called": "D"
-   },
-   "WI-01": {
-    "d": 158839,
-    "r": 146885,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87483,
-    "called": "D"
-   },
-   "MN-04": {
-    "d": 245700,
-    "r": 90067,
-    "o": 477,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87224,
+    "raceId": 86959,
     "called": "D"
    },
    "CA-24": {
@@ -8708,41 +8661,59 @@
     "raceId": 86968,
     "called": "D"
    },
-   "TX-08": {
-    "d": 124840,
-    "r": 141874,
+   "CA-27": {
+    "d": 149275,
+    "r": 83173,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 56005,
-    "called": "R"
-   },
-   "CA-02": {
-    "d": 214892,
-    "r": 106990,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86979,
+    "raceId": 86976,
     "called": "D"
    },
-   "CA-33": {
-    "d": 141703,
-    "r": 63464,
+   "WI-02": {
+    "d": 317125,
+    "r": 0,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86983,
+    "raceId": 87484,
     "called": "D"
    },
-   "TX-04": {
-    "d": 134720,
-    "r": 171745,
+   "CA-21": {
+    "d": 109894,
+    "r": 59097,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 56004,
-    "called": "R"
+    "raceId": 86970,
+    "called": "D"
+   },
+   "WI-04": {
+    "d": 211898,
+    "r": 46301,
+    "o": 6733,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87486,
+    "called": "D"
+   },
+   "WI-01": {
+    "d": 158839,
+    "r": 146885,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87483,
+    "called": "D"
+   },
+   "MN-04": {
+    "d": 245700,
+    "r": 90067,
+    "o": 477,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87224,
+    "called": "D"
    },
    "CA-29": {
     "d": 175124,
@@ -8888,50 +8859,41 @@
     "raceId": 87489,
     "called": "R"
    },
-   "TX-22": {
-    "d": 140115,
-    "r": 150520,
+   "TX-08": {
+    "d": 124840,
+    "r": 141874,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 56008,
+    "raceId": 56005,
     "called": "R"
    },
-   "MT-01": {
-    "d": 135132,
-    "r": 124854,
-    "o": 7721,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87245,
-    "called": "D"
-   },
-   "CA-36": {
-    "d": 224286,
-    "r": 82807,
+   "CA-02": {
+    "d": 214892,
+    "r": 106990,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86986,
+    "raceId": 86979,
     "called": "D"
    },
-   "TX-21": {
-    "d": 163036,
-    "r": 194916,
+   "CA-33": {
+    "d": 141703,
+    "r": 63464,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 56007,
+    "raceId": 86983,
+    "called": "D"
+   },
+   "TX-04": {
+    "d": 134720,
+    "r": 171745,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 56004,
     "called": "R"
-   },
-   "VT-AL": {
-    "d": 198758,
-    "r": 94078,
-    "o": 11839,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87502,
-    "called": "D"
    },
    "CA-38": {
     "d": 145577,
@@ -9068,85 +9030,49 @@
     "raceId": 56011,
     "called": "D"
    },
-   "CA-49": {
-    "d": 193264,
-    "r": 131059,
+   "TX-22": {
+    "d": 140115,
+    "r": 150520,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87000,
-    "called": "D"
-   },
-   "CA-46": {
-    "d": 139833,
-    "r": 55585,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86997,
-    "called": "D"
-   },
-   "CA-41": {
-    "d": 171380,
-    "r": 82171,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 86992,
-    "called": "D"
-   },
-   "NV-02": {
-    "d": 161624,
-    "r": 142761,
-    "o": 17636,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87257,
-    "called": "D"
-   },
-   "OK-02": {
-    "d": 61409,
-    "r": 144054,
-    "o": 6520,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87510,
+    "raceId": 56008,
     "called": "R"
    },
-   "NE-01": {
-    "d": 121416,
-    "r": 128955,
-    "o": 9266,
+   "MT-01": {
+    "d": 135132,
+    "r": 124854,
+    "o": 7721,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 87251,
-    "called": "R"
-   },
-   "NV-01": {
-    "d": 140944,
-    "r": 89724,
-    "o": 7377,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87256,
+    "raceId": 87245,
     "called": "D"
    },
-   "NE-03": {
-    "d": 49109,
-    "r": 174552,
-    "o": 22172,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87253,
-    "called": "R"
-   },
-   "CA-42": {
-    "d": 175594,
-    "r": 107784,
+   "CA-36": {
+    "d": 224286,
+    "r": 82807,
     "o": 0,
     "pct": 100.0,
     "src": "civicapi",
-    "raceId": 86993,
+    "raceId": 86986,
+    "called": "D"
+   },
+   "TX-21": {
+    "d": 163036,
+    "r": 194916,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 56007,
+    "called": "R"
+   },
+   "VT-AL": {
+    "d": 198758,
+    "r": 94078,
+    "o": 11839,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87502,
     "called": "D"
    },
    "CA-48": {
@@ -9246,6 +9172,123 @@
     "pct": 100.0,
     "src": "civicapi",
     "raceId": 86995,
+    "called": "D"
+   },
+   "CA-49": {
+    "d": 193264,
+    "r": 131059,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87000,
+    "called": "D"
+   },
+   "CA-46": {
+    "d": 139833,
+    "r": 55585,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86997,
+    "called": "D"
+   },
+   "CA-41": {
+    "d": 171380,
+    "r": 82171,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86992,
+    "called": "D"
+   },
+   "NV-02": {
+    "d": 161624,
+    "r": 142761,
+    "o": 17636,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87257,
+    "called": "D"
+   },
+   "OK-02": {
+    "d": 61409,
+    "r": 144054,
+    "o": 6520,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87510,
+    "called": "R"
+   },
+   "NE-01": {
+    "d": 121416,
+    "r": 128955,
+    "o": 9266,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87251,
+    "called": "R"
+   },
+   "NV-01": {
+    "d": 140944,
+    "r": 89724,
+    "o": 7377,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87256,
+    "called": "D"
+   },
+   "NE-03": {
+    "d": 49109,
+    "r": 174552,
+    "o": 22172,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87253,
+    "called": "R"
+   },
+   "CA-42": {
+    "d": 175594,
+    "r": 107784,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 86993,
+    "called": "D"
+   },
+   "CA-05": {
+    "d": 131717,
+    "r": 164788,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87005,
+    "called": "R"
+   },
+   "NV-03": {
+    "d": 161418,
+    "r": 103197,
+    "o": 6345,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87258,
+    "called": "D"
+   },
+   "CA-07": {
+    "d": 256153,
+    "r": 0,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87007,
+    "called": "D"
+   },
+   "WA-02": {
+    "d": 232074,
+    "r": 115410,
+    "o": 1377,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87515,
     "called": "D"
    },
    "CA-09": {
@@ -9392,114 +9435,6 @@
     "raceId": 87520,
     "called": "D"
    },
-   "CA-05": {
-    "d": 131717,
-    "r": 164788,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87005,
-    "called": "R"
-   },
-   "NV-03": {
-    "d": 161418,
-    "r": 103197,
-    "o": 6345,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87258,
-    "called": "D"
-   },
-   "CA-07": {
-    "d": 256153,
-    "r": 0,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87007,
-    "called": "D"
-   },
-   "WA-02": {
-    "d": 232074,
-    "r": 115410,
-    "o": 1377,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87515,
-    "called": "D"
-   },
-   "MA-04": {
-    "d": 201643,
-    "r": 100330,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87269,
-    "called": "D"
-   },
-   "CO-02": {
-    "d": 278547,
-    "r": 87372,
-    "o": 7078,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87011,
-    "called": "D"
-   },
-   "MA-06": {
-    "d": 211483,
-    "r": 121683,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87271,
-    "called": "D"
-   },
-   "MA-03": {
-    "d": 180235,
-    "r": 80639,
-    "o": 6727,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87268,
-    "called": "D"
-   },
-   "MA-08": {
-    "d": 204532,
-    "r": 77158,
-    "o": 11030,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87273,
-    "called": "D"
-   },
-   "CO-05": {
-    "d": 157803,
-    "r": 141986,
-    "o": 11485,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87014,
-    "called": "D"
-   },
-   "MA-02": {
-    "d": 198782,
-    "r": 0,
-    "o": 0,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87267,
-    "called": "D"
-   },
-   "CO-07": {
-    "d": 230042,
-    "r": 136990,
-    "o": 11883,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87016,
-    "called": "D"
-   },
    "MA-01": {
     "d": 180528,
     "r": 0,
@@ -9597,6 +9532,87 @@
     "pct": 100.0,
     "src": "civicapi",
     "raceId": 87017,
+    "called": "D"
+   },
+   "MA-04": {
+    "d": 201643,
+    "r": 100330,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87269,
+    "called": "D"
+   },
+   "CO-02": {
+    "d": 278547,
+    "r": 87372,
+    "o": 7078,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87011,
+    "called": "D"
+   },
+   "MA-06": {
+    "d": 211483,
+    "r": 121683,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87271,
+    "called": "D"
+   },
+   "MA-03": {
+    "d": 180235,
+    "r": 80639,
+    "o": 6727,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87268,
+    "called": "D"
+   },
+   "MA-08": {
+    "d": 204532,
+    "r": 77158,
+    "o": 11030,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87273,
+    "called": "D"
+   },
+   "CO-05": {
+    "d": 157803,
+    "r": 141986,
+    "o": 11485,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87014,
+    "called": "D"
+   },
+   "MA-02": {
+    "d": 198782,
+    "r": 0,
+    "o": 0,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87267,
+    "called": "D"
+   },
+   "CO-07": {
+    "d": 230042,
+    "r": 136990,
+    "o": 11883,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87016,
+    "called": "D"
+   },
+   "CT-05": {
+    "d": 146368,
+    "r": 106670,
+    "o": 62,
+    "pct": 100.0,
+    "src": "civicapi",
+    "raceId": 87025,
     "called": "D"
    },
    "NJ-03": {
@@ -9732,15 +9748,6 @@
     "pct": 100.0,
     "src": "civicapi",
     "raceId": 87287,
-    "called": "D"
-   },
-   "CT-05": {
-    "d": 146368,
-    "r": 106670,
-    "o": 62,
-    "pct": 100.0,
-    "src": "civicapi",
-    "raceId": 87025,
     "called": "D"
    },
    "GU-GOV": {
