@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-22T11:55:38+00:00",
+ "generated": "2026-12-22T11:56:38+00:00",
  "sources": {
   "kalshi": {
    "ok": true,
-   "at": "2026-12-22T11:55:41+00:00"
+   "at": "2026-12-22T11:56:41+00:00"
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-12-22T11:55:41+00:00"
+   "at": "2026-12-22T11:56:41+00:00"
   },
   "predictit": {
    "ok": false,
@@ -21,7 +21,7 @@
   },
   "polldesk": {
    "ok": true,
-   "at": "2026-12-22T11:55:41+00:00"
+   "at": "2026-12-22T11:56:42+00:00"
   },
   "forecast": {
    "ok": false,
@@ -30,11 +30,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2026-12-22T11:55:42+00:00"
+   "at": "2026-12-22T11:56:42+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2026-12-22T11:55:42+00:00"
+   "at": "2026-12-22T11:56:42+00:00"
   }
  },
  "baseline": {
@@ -49,11 +49,9 @@
    "GA": 99.8,
    "IA": 99.8,
    "NV": 99.9,
-   "SC": 1.9
+   "WI": 98.6
   },
-  "sen": {
-   "ME": 99.9
-  },
+  "sen": {},
   "senate_d": 99.9,
   "house_d": 99.9
  },
@@ -5082,18 +5080,18 @@
   "matched": 506,
   "debug": {
    "mode": "filtered",
-   "fetched": 276,
+   "fetched": 396,
    "total": null,
-   "updated": "2026-12-22T11:55:41+00:00",
+   "updated": "2026-12-22T11:56:42+00:00",
    "final": false,
    "filters": {
     "senate": "US Senate",
     "governor": "Governor",
     "house": "House of Representatives"
    },
-   "started": "2026-12-22T11:55:38+00:00",
+   "started": "2026-12-22T11:56:38+00:00",
    "types": {
-    "House of Representatives": 160,
+    "House of Representatives": 280,
     "Governor": 60,
     "US Senate": 56
    },
@@ -5183,7 +5181,7 @@
   }
  },
  "results": {
-  "updated": "2026-12-22T11:55:42+00:00",
+  "updated": "2026-12-22T11:56:42+00:00",
   "races": {
    "AZ-GOV": {
     "d": 1434824,
