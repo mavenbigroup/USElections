@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-24T02:47:01+00:00",
+ "generated": "2026-12-24T02:48:02+00:00",
  "sources": {
   "kalshi": {
    "ok": true,
-   "at": "2026-12-24T02:47:05+00:00"
+   "at": "2026-12-24T02:48:05+00:00"
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-12-24T02:47:05+00:00"
+   "at": "2026-12-24T02:48:05+00:00"
   },
   "predictit": {
    "ok": false,
@@ -21,7 +21,7 @@
   },
   "polldesk": {
    "ok": true,
-   "at": "2026-12-24T02:47:06+00:00"
+   "at": "2026-12-24T02:48:06+00:00"
   },
   "forecast": {
    "ok": false,
@@ -30,11 +30,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2026-12-24T02:47:07+00:00"
+   "at": "2026-12-24T02:48:07+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2026-12-24T02:47:07+00:00"
+   "at": "2026-12-24T02:48:07+00:00"
   }
  },
  "baseline": {
@@ -5082,20 +5082,20 @@
   "matched": 506,
   "debug": {
    "mode": "filtered",
-   "fetched": 156,
+   "fetched": 116,
    "total": null,
-   "updated": "2026-12-24T02:47:06+00:00",
+   "updated": "2026-12-24T02:48:07+00:00",
    "final": false,
    "filters": {
     "senate": "US Senate",
     "governor": "Governor",
     "house": "House of Representatives"
    },
-   "started": "2026-12-24T02:47:04+00:00",
+   "started": "2026-12-24T02:48:05+00:00",
    "types": {
-    "Governor": 60,
     "US Senate": 56,
-    "House of Representatives": 40
+    "Governor": 40,
+    "House of Representatives": 20
    },
    "matched": 506,
    "matched_keys": [
@@ -5183,7 +5183,7 @@
   }
  },
  "results": {
-  "updated": "2026-12-24T02:47:07+00:00",
+  "updated": "2026-12-24T02:48:07+00:00",
   "races": {
    "GA-GOV": {
     "d": 2273918,
