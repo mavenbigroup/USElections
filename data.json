@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T23:21:21+00:00",
+ "generated": "2026-12-27T23:22:21+00:00",
  "sources": {
   "kalshi": {
    "ok": false,
@@ -8,7 +8,7 @@
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-12-27T23:21:26+00:00"
+   "at": "2026-12-27T23:22:26+00:00"
   },
   "predictit": {
    "ok": false,
@@ -22,7 +22,7 @@
   },
   "polldesk": {
    "ok": true,
-   "at": "2026-12-27T23:21:27+00:00"
+   "at": "2026-12-27T23:22:27+00:00"
   },
   "forecast": {
    "ok": false,
@@ -31,11 +31,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2026-12-27T23:21:28+00:00"
+   "at": "2026-12-27T23:22:28+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2026-12-27T23:21:28+00:00"
+   "at": "2026-12-27T23:22:28+00:00"
   }
  },
  "baseline": {
@@ -5081,20 +5081,20 @@
   "matched": 506,
   "debug": {
    "mode": "filtered",
-   "fetched": 572,
+   "fetched": 156,
    "total": null,
-   "updated": "2026-12-27T23:21:12+00:00",
-   "final": true,
+   "updated": "2026-12-27T23:22:28+00:00",
+   "final": false,
    "filters": {
     "senate": "US Senate",
     "governor": "Governor",
     "house": "House of Representatives"
    },
-   "started": "2026-12-27T23:21:08+00:00",
+   "started": "2026-12-27T23:22:26+00:00",
    "types": {
-    "House of Representatives": 456,
     "Governor": 60,
-    "US Senate": 56
+    "US Senate": 56,
+    "House of Representatives": 40
    },
    "matched": 506,
    "matched_keys": [
@@ -5182,7 +5182,7 @@
   }
  },
  "results": {
-  "updated": "2026-12-27T23:21:28+00:00",
+  "updated": "2026-12-27T23:22:28+00:00",
   "races": {
    "SC-GOV": {
     "d": 960556,
