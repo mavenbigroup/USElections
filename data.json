@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-31T22:41:17+00:00",
+ "generated": "2026-12-31T22:42:17+00:00",
  "sources": {
   "kalshi": {
    "ok": false,
    "at": "2026-12-26T14:16:56+00:00",
-   "error": "no Kalshi prices parsed: CONTROLS-2026: HTTP Error 429: Too Many Requests; CONTROLH-2026: HTTP Error 429: Too Many Requests"
+   "error": "no Kalshi prices parsed: CONTROLH-2026: HTTP Error 429: Too Many Requests"
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-12-31T22:41:22+00:00"
+   "at": "2026-12-31T22:42:22+00:00"
   },
   "predictit": {
    "ok": false,
@@ -22,7 +22,7 @@
   },
   "polldesk": {
    "ok": true,
-   "at": "2026-12-31T22:41:22+00:00"
+   "at": "2026-12-31T22:42:22+00:00"
   },
   "forecast": {
    "ok": false,
@@ -31,11 +31,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2026-12-31T22:41:23+00:00"
+   "at": "2026-12-31T22:42:23+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2026-12-31T22:41:23+00:00"
+   "at": "2026-12-31T22:42:23+00:00"
   }
  },
  "baseline": {
@@ -5081,20 +5081,20 @@
   "matched": 506,
   "debug": {
    "mode": "filtered",
-   "fetched": 276,
+   "fetched": 156,
    "total": null,
-   "updated": "2026-12-31T22:41:22+00:00",
+   "updated": "2026-12-31T22:42:23+00:00",
    "final": false,
    "filters": {
     "senate": "US Senate",
     "governor": "Governor",
     "house": "House of Representatives"
    },
-   "started": "2026-12-31T22:41:19+00:00",
+   "started": "2026-12-31T22:42:20+00:00",
    "types": {
-    "House of Representatives": 160,
     "Governor": 60,
-    "US Senate": 56
+    "US Senate": 56,
+    "House of Representatives": 40
    },
    "matched": 506,
    "matched_keys": [
@@ -5182,7 +5182,7 @@
   }
  },
  "results": {
-  "updated": "2026-12-31T22:41:23+00:00",
+  "updated": "2026-12-31T22:42:23+00:00",
   "races": {
    "ME-GOV": {
     "d": 386970,
