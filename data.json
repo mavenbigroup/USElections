@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T09:08:44+00:00",
+ "generated": "2026-12-31T09:09:44+00:00",
  "sources": {
   "kalshi": {
    "ok": false,
@@ -8,7 +8,7 @@
   },
   "polymarket": {
    "ok": true,
-   "at": "2026-12-31T09:08:50+00:00"
+   "at": "2026-12-31T09:09:48+00:00"
   },
   "predictit": {
    "ok": false,
@@ -22,7 +22,7 @@
   },
   "polldesk": {
    "ok": true,
-   "at": "2026-12-31T09:08:50+00:00"
+   "at": "2026-12-31T09:09:49+00:00"
   },
   "forecast": {
    "ok": false,
@@ -31,11 +31,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2026-12-31T09:08:51+00:00"
+   "at": "2026-12-31T09:09:50+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2026-12-31T09:08:51+00:00"
+   "at": "2026-12-31T09:09:50+00:00"
   }
  },
  "baseline": {
@@ -5081,18 +5081,18 @@
   "matched": 506,
   "debug": {
    "mode": "filtered",
-   "fetched": 572,
+   "fetched": 396,
    "total": null,
-   "updated": "2026-12-31T09:08:51+00:00",
-   "final": true,
+   "updated": "2026-12-31T09:09:49+00:00",
+   "final": false,
    "filters": {
     "senate": "US Senate",
     "governor": "Governor",
     "house": "House of Representatives"
    },
-   "started": "2026-12-31T09:08:46+00:00",
+   "started": "2026-12-31T09:09:46+00:00",
    "types": {
-    "House of Representatives": 456,
+    "House of Representatives": 280,
     "Governor": 60,
     "US Senate": 56
    },
@@ -5182,7 +5182,7 @@
   }
  },
  "results": {
-  "updated": "2026-12-31T09:08:51+00:00",
+  "updated": "2026-12-31T09:09:50+00:00",
   "races": {
    "ME-GOV": {
     "d": 386970,
