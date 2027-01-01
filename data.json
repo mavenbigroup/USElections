@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T18:59:11+00:00",
+ "generated": "2027-01-01T19:00:11+00:00",
  "sources": {
   "kalshi": {
    "ok": false,
@@ -8,7 +8,7 @@
   },
   "polymarket": {
    "ok": true,
-   "at": "2027-01-01T18:59:13+00:00"
+   "at": "2027-01-01T19:00:13+00:00"
   },
   "predictit": {
    "ok": false,
@@ -32,11 +32,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2027-01-01T18:59:21+00:00"
+   "at": "2027-01-01T19:00:16+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2027-01-01T18:59:21+00:00"
+   "at": "2027-01-01T19:00:16+00:00"
   }
  },
  "baseline": {
@@ -528,20 +528,20 @@
   "count": 0,
   "matched": 0,
   "debug": {
-   "mode": "full",
+   "mode": null,
    "fetched": 0,
    "total": null,
-   "updated": "2027-01-01T18:59:12+00:00",
-   "final": true,
-   "filters": {},
-   "started": "2027-01-01T18:58:47+00:00",
+   "updated": "2027-01-01T19:00:10+00:00",
+   "final": false,
+   "filters": null,
+   "started": "2027-01-01T19:00:04+00:00",
    "types": {},
    "matched": 0,
    "matched_keys": []
   }
  },
  "results": {
-  "updated": "2027-01-01T18:59:21+00:00",
+  "updated": "2027-01-01T19:00:16+00:00",
   "races": {
    "GU-GOV": {
     "d": 14925,
