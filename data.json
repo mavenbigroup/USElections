@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-02T07:07:14+00:00",
+ "generated": "2027-01-02T07:08:14+00:00",
  "sources": {
   "kalshi": {
    "ok": false,
@@ -8,7 +8,7 @@
   },
   "polymarket": {
    "ok": true,
-   "at": "2027-01-02T07:07:18+00:00"
+   "at": "2027-01-02T07:08:17+00:00"
   },
   "predictit": {
    "ok": false,
@@ -23,7 +23,7 @@
   "polldesk": {
    "ok": false,
    "at": "2027-01-01T11:33:23+00:00",
-   "error": "HTTP Error 502: Bad Gateway"
+   "error": "Polling Desk table parsed nothing"
   },
   "forecast": {
    "ok": false,
@@ -32,11 +32,11 @@
   },
   "results_auto": {
    "ok": true,
-   "at": "2027-01-02T07:07:19+00:00"
+   "at": "2027-01-02T07:08:20+00:00"
   },
   "results": {
    "ok": true,
-   "at": "2027-01-02T07:07:19+00:00"
+   "at": "2027-01-02T07:08:20+00:00"
   }
  },
  "baseline": {
@@ -531,17 +531,17 @@
    "mode": "full",
    "fetched": 0,
    "total": null,
-   "updated": "2027-01-02T07:07:06+00:00",
+   "updated": "2027-01-02T07:08:07+00:00",
    "final": true,
    "filters": {},
-   "started": "2027-01-02T07:07:06+00:00",
+   "started": "2027-01-02T07:08:06+00:00",
    "types": {},
    "matched": 0,
    "matched_keys": []
   }
  },
  "results": {
-  "updated": "2027-01-02T07:07:19+00:00",
+  "updated": "2027-01-02T07:08:20+00:00",
   "races": {
    "GU-GOV": {
     "d": 14925,
